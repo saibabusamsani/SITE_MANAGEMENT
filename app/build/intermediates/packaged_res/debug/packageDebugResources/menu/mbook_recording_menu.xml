@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/more"
+        android:icon="@drawable/ic_menu_options"
+        android:orderInCategory="80"
+        android:title="@string/more"
+        app:showAsAction="always">
+        <menu>
+
+            <item
+                android:id="@+id/save"
+                android:icon="@drawable/ic_save_black"
+                android:title="@string/save_as_drafts"
+                app:showAsAction="always" />
+
+            <item
+                android:id="@+id/edit"
+                android:icon="@drawable/ic_action_edit"
+                android:title="@string/edit"
+                app:showAsAction="always" />
+
+            <item
+                android:id="@+id/calculate"
+                android:icon="@drawable/ic_calculator"
+                android:title="@string/calculate"
+                app:showAsAction="always" />
+
+            <item
+                android:id="@+id/add_boq"
+                android:icon="@drawable/ic_add_boq"
+                android:title="@string/add_boq"
+                app:showAsAction="always" />
+
+            <item
+                android:id="@+id/delete_boq"
+                android:icon="@drawable/ic_del_boq"
+                android:title="@string/delete_boq"
+                app:showAsAction="always" />
+
+            <item
+                android:id="@+id/change_autosave_timer"
+                android:icon="@drawable/ic_action_edit"
+                android:title="@string/change_autosave_timer"
+                app:showAsAction="always" />
+        </menu>
+    </item>
+</menu>

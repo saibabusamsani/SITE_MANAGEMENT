@@ -1,0 +1,740 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.leadwinner.gpms_upsida"
+4    android:versionCode="11"
+5    android:versionName="1.0.5" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:7:5-67
+11-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:7:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:8:5-79
+12-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:8:22-76
+13    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+13-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:9:5-82
+13-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:9:22-79
+14    <uses-permission android:name="android.permission.WAKE_LOCK" />
+14-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:10:5-68
+14-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:10:22-65
+15
+16    <!-- External storage for caching. -->
+17    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+17-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:13:5-81
+17-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:13:22-78
+18    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+18-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:14:5-80
+18-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:14:22-77
+19    <!-- <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" /> -->
+20
+21    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+21-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:17:5-74
+21-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:17:22-72
+22
+23    <!-- Camera permission -->
+24    <uses-permission android:name="android.permission.CAMERA" />
+24-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:20:5-65
+24-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:20:22-62
+25
+26    <uses-feature
+26-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:21:5-87
+27        android:name="android.hardware.camera.any"
+27-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:21:19-61
+28        android:required="true" />
+28-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:21:62-85
+29    <uses-feature android:name="android.hardware.camera.flash" />
+29-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:22:5-65
+29-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:22:19-63
+30    <!-- Phone call permission -->
+31    <uses-permission android:name="android.permission.CALL_PHONE" />
+31-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:24:5-69
+31-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:24:22-66
+32
+33    <!-- My Location -->
+34    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+34-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:27:5-80
+34-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:27:22-78
+35    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+35-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:28:5-79
+35-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:28:22-76
+36
+37    <uses-feature android:name="android.hardware.location.gps" />
+37-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:29:5-66
+37-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:29:19-63
+38    <!-- Accounts permissions -->
+39    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+39-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:31:5-71
+39-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:31:22-68
+40    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+40-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:32:5-76
+40-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:32:22-74
+41
+42    <!-- SyncAdapter permissions -->
+43    <uses-permission android:name="android.permission.READ_SYNC_SETTINGS" />
+43-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:35:5-77
+43-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:35:22-74
+44    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS" />
+44-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:36:5-78
+44-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:36:22-75
+45    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS" />
+45-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:37:5-80
+45-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:37:22-77
+46
+47    <!-- Record Audio permissions -->
+48    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+48-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:40:5-71
+48-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:40:22-68
+49    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+49-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:41:5-72
+49-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:41:22-69
+50    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION" />
+50-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:42:5-80
+50-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:42:22-77
+51    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+51-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:44:5-76
+51-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:44:22-74
+52
+53    <uses-feature
+53-->[com.google.android.gms:play-services-maps:19.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\2b6e1340cce98ae350a8de8ebd6a5fc5\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:26:5-28:35
+54        android:glEsVersion="0x00020000"
+54-->[com.google.android.gms:play-services-maps:19.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\2b6e1340cce98ae350a8de8ebd6a5fc5\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:27:9-41
+55        android:required="true" />
+55-->[com.google.android.gms:play-services-maps:19.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\2b6e1340cce98ae350a8de8ebd6a5fc5\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:28:9-32
+56
+57    <queries>
+57-->[com.google.android.gms:play-services-maps:19.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\2b6e1340cce98ae350a8de8ebd6a5fc5\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:30:5-34:15
+58
+59        <!-- Needs to be explicitly declared on Android R+ -->
+60        <package android:name="com.google.android.apps.maps" />
+60-->[com.google.android.gms:play-services-maps:19.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\2b6e1340cce98ae350a8de8ebd6a5fc5\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:33:9-64
+60-->[com.google.android.gms:play-services-maps:19.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\2b6e1340cce98ae350a8de8ebd6a5fc5\transformed\jetified-play-services-maps-19.0.0\AndroidManifest.xml:33:18-61
+61    </queries> <!-- Is required to launch foreground extraction service for targetSdkVersion 34+. -->
+62    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+62-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:15:5-87
+62-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:15:22-84
+63
+64    <permission
+64-->[androidx.core:core:1.13.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\0d12dfcbc98d3add203458e9b603f324\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+65        android:name="com.leadwinner.gpms_upsida.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+65-->[androidx.core:core:1.13.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\0d12dfcbc98d3add203458e9b603f324\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+66        android:protectionLevel="signature" />
+66-->[androidx.core:core:1.13.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\0d12dfcbc98d3add203458e9b603f324\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+67
+68    <uses-permission android:name="com.leadwinner.gpms_upsida.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+68-->[androidx.core:core:1.13.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\0d12dfcbc98d3add203458e9b603f324\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+68-->[androidx.core:core:1.13.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\0d12dfcbc98d3add203458e9b603f324\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+69
+70    <application
+70-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:46:5-226:19
+71        android:name="com.leadwinner.gpms_upsida.GPMSApplication"
+71-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:48:9-66
+72        android:allowBackup="false"
+72-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:49:9-36
+73        android:appComponentFactory="true"
+73-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:58:9-43
+74        android:debuggable="true"
+75        android:extractNativeLibs="false"
+76        android:hardwareAccelerated="false"
+76-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:54:9-44
+77        android:icon="@drawable/ic_launcher"
+77-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:50:9-45
+78        android:label="@string/app_name"
+78-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:51:9-41
+79        android:largeHeap="true"
+79-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:52:9-33
+80        android:networkSecurityConfig="@xml/network_security_config"
+80-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:57:9-69
+81        android:requestLegacyExternalStorage="true"
+81-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:47:9-52
+82        android:supportsRtl="true"
+82-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:53:9-35
+83        android:testOnly="true"
+84        android:theme="@style/AppTheme" >
+84-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:56:9-40
+85        <meta-data
+85-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:59:9-61:70
+86            android:name="com.google.android.maps.v2.API_KEY"
+86-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:60:13-62
+87            android:value="AIzaSyB1GtgOVsd-FRnZyk0chGNIktRr3JPe5Ds" />
+87-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:61:13-68
+88        <!-- android:value="AIzaSyAy44gM9fG0PiG8OBKXgP6BAJMraVjDLlo" /> -->
+89        <!-- sravan's api -->
+90        <!-- Live on 11-nov-2017 android:value="AIzaSyD_2wyV4TUT-7RjHx32lb7giLHqH9PMWJk" /> -->
+91        <!--
+92        android:value="AIzaSyB1GtgOVsd-FRnZyk0chGNIktRr3JPe5Ds"/>
+93        android:value="AIzaSyDPQ6r4_j9h5Pqz0mqSxFNoIzErotRLtwc" />
+94        -->
+95
+96
+97        <!-- <provider -->
+98        <!-- android:name="com.leadwinner.gpms_upsida.provider.GenericFileProvider" -->
+99        <!-- android:authorities="com.leadwinner.gpms_upsida.provider.GenericFileProvider" -->
+100        <!-- android:exported="false" -->
+101        <!-- android:grantUriPermissions="true"> -->
+102        <!-- <meta-data -->
+103        <!-- android:name="android.support.FILE_PROVIDER_PATHS" -->
+104        <!-- android:resource="@xml/provider_paths"/> -->
+105        <!-- </provider> -->
+106
+107        <provider
+108            android:name="androidx.core.content.FileProvider"
+108-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:80:13-62
+109            android:authorities="com.leadwinner.gpms_upsida.provider.GenericFileProvider"
+109-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:81:13-90
+110            android:exported="false"
+110-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:82:13-37
+111            android:grantUriPermissions="true" >
+111-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:83:13-47
+112            <meta-data
+112-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:84:13-86:57
+113                android:name="android.support.FILE_PROVIDER_PATHS"
+113-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:85:17-67
+114                android:resource="@xml/provider_paths" />
+114-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:86:17-55
+115        </provider>
+116        <provider
+117            android:name="androidx.core.content.FileProvider"
+117-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:80:13-62
+118            android:authorities="com.leadwinner.gpms_upsida.provider.GenericFileProvider"
+118-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:81:13-90
+119            android:exported="false"
+119-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:82:13-37
+120            android:grantUriPermissions="true" >
+120-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:83:13-47
+121            <meta-data
+121-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:84:13-86:57
+122                android:name="android.support.FILE_PROVIDER_PATHS"
+122-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:85:17-67
+123                android:resource="@xml/file_paths" />
+123-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:86:17-55
+124        </provider>
+125
+126        <activity
+126-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:99:9-110:20
+127            android:name="com.leadwinner.gpms_upsida.ScreenSplash"
+127-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:100:13-67
+128            android:exported="true"
+128-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:103:13-36
+129            android:label="@string/app_name"
+129-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:101:13-45
+130            android:screenOrientation="portrait"
+130-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:102:13-49
+131            android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen" >
+131-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:104:13-80
+132            <intent-filter>
+132-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:105:13-109:29
+133                <action android:name="android.intent.action.MAIN" />
+133-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:106:17-69
+133-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:106:25-66
+134
+135                <category android:name="android.intent.category.LAUNCHER" />
+135-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:108:17-77
+135-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:108:27-74
+136            </intent-filter>
+137        </activity>
+138        <activity
+138-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:111:9-118:55
+139            android:name="com.leadwinner.gpms_upsida.MainActivity"
+139-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:112:13-67
+140            android:alwaysRetainTaskState="true"
+140-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:113:13-49
+141            android:configChanges="keyboardHidden|orientation|screenSize"
+141-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:114:13-74
+142            android:hardwareAccelerated="true"
+142-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:117:13-47
+143            android:launchMode="singleTask"
+143-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:115:13-44
+144            android:screenOrientation="portrait"
+144-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:116:13-49
+145            android:windowSoftInputMode="adjustPan" />
+145-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:118:13-52
+146        <activity
+146-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:119:9-123:46
+147            android:name="com.leadwinner.gpms_upsida.LoginActivity"
+147-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:120:13-68
+148            android:hardwareAccelerated="true"
+148-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:121:13-47
+149            android:screenOrientation="portrait"
+149-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:122:13-49
+150            android:theme="@style/AppTheme" />
+150-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:123:13-44
+151        <activity
+151-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:124:9-127:63
+152            android:name="com.leadwinner.gpms_upsida.SignatureActivity"
+152-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:125:13-72
+153            android:screenOrientation="portrait"
+153-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:126:13-49
+154            android:theme="@android:style/Theme.NoTitleBar" />
+154-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:127:13-60
+155
+156        <provider
+156-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:129:9-133:39
+157            android:name="com.leadwinner.gpms_upsida.provider.OperationsProvider"
+157-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:130:13-82
+158            android:authorities="com.leadwinner.gpms_upsida.provider.OperationsProvider"
+158-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:131:13-89
+159            android:exported="false"
+159-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:132:13-37
+160            android:syncable="true" />
+160-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:133:13-36
+161
+162        <service
+162-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:135:9-145:19
+163            android:name="com.leadwinner.gpms_upsida.account.AuthenticationService"
+163-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:136:13-84
+164            android:exported="false" >
+164-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:137:13-37
+165            <intent-filter>
+165-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:138:13-140:29
+166                <action android:name="android.accounts.AccountAuthenticator" />
+166-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:139:17-80
+166-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:139:25-77
+167            </intent-filter>
+168
+169            <meta-data
+169-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:142:13-144:57
+170                android:name="android.accounts.AccountAuthenticator"
+170-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:143:17-69
+171                android:resource="@xml/authenticator" />
+171-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:144:17-54
+172        </service>
+173        <service
+173-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:146:9-156:19
+174            android:name="com.leadwinner.gpms_upsida.sync.SyncService"
+174-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:147:13-71
+175            android:exported="false" >
+175-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:148:13-37
+176            <intent-filter>
+176-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:149:13-151:29
+177                <action android:name="android.content.SyncAdapter" />
+177-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:150:17-70
+177-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:150:25-67
+178            </intent-filter>
+179
+180            <meta-data
+180-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:153:13-155:55
+181                android:name="android.content.SyncAdapter"
+181-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:154:17-59
+182                android:resource="@xml/syncadapter" />
+182-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:155:17-52
+183        </service>
+184
+185        <receiver
+185-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:158:9-159:39
+186            android:name="com.leadwinner.gpms_upsida.receiver.AlarmReceiver"
+186-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:158:19-83
+187            android:exported="false" />
+187-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:159:13-37
+188        <receiver
+188-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:160:9-161:39
+189            android:name="com.leadwinner.gpms_upsida.receiver.SmsSentReceiver"
+189-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:160:19-85
+190            android:exported="false" />
+190-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:161:13-37
+191        <receiver
+191-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:162:9-163:39
+192            android:name="com.leadwinner.gpms_upsida.receiver.SmsDeliveredReceiver"
+192-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:162:19-90
+193            android:exported="false" />
+193-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:163:13-37
+194        <receiver
+194-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:165:9-172:20
+195            android:name="com.leadwinner.gpms_upsida.receiver.NetworkConnectivityReceiver"
+195-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:166:13-91
+196            android:enabled="true"
+196-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:167:13-35
+197            android:exported="false" >
+197-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:168:13-37
+198            <intent-filter>
+198-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:169:13-171:29
+199                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+199-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:170:17-79
+199-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:170:25-76
+200            </intent-filter>
+201        </receiver>
+202        <receiver
+202-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:173:9-178:20
+203            android:name="com.leadwinner.gpms_upsida.receiver.OTPReceiver"
+203-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:173:19-81
+204            android:exported="false" >
+204-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:174:13-37
+205            <intent-filter>
+205-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:175:13-177:29
+206                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+206-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:176:17-82
+206-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:176:25-79
+207            </intent-filter>
+208        </receiver>
+209
+210        <activity
+210-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:180:9-181:51
+211            android:name="com.leadwinner.gpms_upsida.NewPasswordActivity"
+211-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:180:19-80
+212            android:screenOrientation="portrait" />
+212-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:181:13-49
+213        <activity
+213-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:182:9-184:52
+214            android:name="com.leadwinner.gpms_upsida.OTPRequestActivity"
+214-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:183:13-73
+215            android:screenOrientation="portrait" />
+215-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:184:13-49
+216        <activity
+216-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:185:9-187:15
+217            android:name="com.leadwinner.gpms_upsida.utils.calculatorinputview.activities.ScientificCalNew"
+217-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:185:19-114
+218            android:configChanges="keyboardHidden|orientation|screenSize" />
+218-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:186:13-74
+219        <activity
+219-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:188:9-192:20
+220            android:name="com.leadwinner.gpms_upsida.TermsAndConditions"
+220-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:188:19-79
+221            android:screenOrientation="portrait"
+221-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:189:13-49
+222            android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen" >
+222-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:190:13-80
+223        </activity>
+224        <activity
+224-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:193:9-197:20
+225            android:name="com.leadwinner.gpms_upsida.WelcomeActivity"
+225-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:193:19-76
+226            android:screenOrientation="portrait"
+226-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:194:13-49
+227            android:theme="@style/AppFullScreenTheme" >
+227-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:195:13-54
+228        </activity>
+229        <activity android:name="com.leadwinner.gpms_upsida.fragments.CalculatorHelp" />
+229-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:199:9-87
+229-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:199:19-85
+230        <activity
+230-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:200:9-201:51
+231            android:name="com.leadwinner.gpms_upsida.ULBAndDesignationListActivity"
+231-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:200:19-64
+232            android:screenOrientation="portrait" />
+232-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:201:13-49
+233
+234        <uses-library
+234-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:202:9-204:40
+235            android:name="org.apache.http.legacy"
+235-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:203:13-50
+236            android:required="false" />
+236-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:204:13-37
+237
+238        <meta-data
+238-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:205:9-207:61
+239            android:name="com.google.firebase.messaging.default_notification_icon"
+239-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:206:13-83
+240            android:resource="@drawable/white_login_logo" />
+240-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:207:13-58
+241        <!--
+242             Set color used with incoming notification messages. This is used when no color is set for the incoming
+243             notification message. See README(https://goo.gl/6BKBk7) for more.
+244        -->
+245        <meta-data
+245-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:210:9-212:53
+246            android:name="com.google.firebase.messaging.default_notification_color"
+246-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:211:13-84
+247            android:resource="@color/colorAccent" />
+247-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:212:13-50
+248        <!-- [END fcm_default_icon] -->
+249        <!-- [START fcm_default_channel] -->
+250        <meta-data
+250-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:215:9-217:71
+251            android:name="com.google.firebase.messaging.default_notification_channel_id"
+251-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:216:13-89
+252            android:value="@string/default_notification_channel_id" />
+252-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:217:13-68
+253        <!-- [START firebase_service] -->
+254        <service
+254-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:219:9-225:19
+255            android:name="com.leadwinner.gpms_upsida.fcm.MyFirebaseMessagingService"
+255-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:220:13-59
+256            android:exported="false" >
+256-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:221:13-37
+257            <intent-filter>
+257-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:222:13-224:29
+258                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+258-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:223:17-78
+258-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:223:25-75
+259            </intent-filter>
+260        </service>
+261        <service
+261-->[androidx.camera:camera-camera2:1.5.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\faaeb97eb21e4cc4bda29da08b941403\transformed\jetified-camera-camera2-1.5.2\AndroidManifest.xml:24:9-33:19
+262            android:name="androidx.camera.core.impl.MetadataHolderService"
+262-->[androidx.camera:camera-camera2:1.5.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\faaeb97eb21e4cc4bda29da08b941403\transformed\jetified-camera-camera2-1.5.2\AndroidManifest.xml:25:13-75
+263            android:enabled="false"
+263-->[androidx.camera:camera-camera2:1.5.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\faaeb97eb21e4cc4bda29da08b941403\transformed\jetified-camera-camera2-1.5.2\AndroidManifest.xml:26:13-36
+264            android:exported="false" >
+264-->[androidx.camera:camera-camera2:1.5.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\faaeb97eb21e4cc4bda29da08b941403\transformed\jetified-camera-camera2-1.5.2\AndroidManifest.xml:27:13-37
+265            <meta-data
+265-->[androidx.camera:camera-camera2:1.5.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\faaeb97eb21e4cc4bda29da08b941403\transformed\jetified-camera-camera2-1.5.2\AndroidManifest.xml:30:13-32:89
+266                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+266-->[androidx.camera:camera-camera2:1.5.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\faaeb97eb21e4cc4bda29da08b941403\transformed\jetified-camera-camera2-1.5.2\AndroidManifest.xml:31:17-103
+267                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+267-->[androidx.camera:camera-camera2:1.5.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\faaeb97eb21e4cc4bda29da08b941403\transformed\jetified-camera-camera2-1.5.2\AndroidManifest.xml:32:17-86
+268        </service>
+269
+270        <provider
+270-->[com.squareup.picasso:picasso:2.71828] C:\Users\Kiran\.gradle\caches\8.13\transforms\521872f11ae977a002e813c43835e2e8\transformed\jetified-picasso-2.71828\AndroidManifest.xml:8:9-11:40
+271            android:name="com.squareup.picasso.PicassoProvider"
+271-->[com.squareup.picasso:picasso:2.71828] C:\Users\Kiran\.gradle\caches\8.13\transforms\521872f11ae977a002e813c43835e2e8\transformed\jetified-picasso-2.71828\AndroidManifest.xml:9:13-64
+272            android:authorities="com.leadwinner.gpms_upsida.com.squareup.picasso"
+272-->[com.squareup.picasso:picasso:2.71828] C:\Users\Kiran\.gradle\caches\8.13\transforms\521872f11ae977a002e813c43835e2e8\transformed\jetified-picasso-2.71828\AndroidManifest.xml:10:13-72
+273            android:exported="false" />
+273-->[com.squareup.picasso:picasso:2.71828] C:\Users\Kiran\.gradle\caches\8.13\transforms\521872f11ae977a002e813c43835e2e8\transformed\jetified-picasso-2.71828\AndroidManifest.xml:11:13-37
+274
+275        <meta-data
+275-->[com.google.maps.android:android-maps-utils:0.4.3] C:\Users\Kiran\.gradle\caches\8.13\transforms\5f8dddd32bb99e400f56a1f5b4590754\transformed\jetified-android-maps-utils-0.4.3\AndroidManifest.xml:8:9-10:69
+276            android:name="com.google.android.gms.version"
+276-->[com.google.maps.android:android-maps-utils:0.4.3] C:\Users\Kiran\.gradle\caches\8.13\transforms\5f8dddd32bb99e400f56a1f5b4590754\transformed\jetified-android-maps-utils-0.4.3\AndroidManifest.xml:9:13-58
+277            android:value="@integer/google_play_services_version" />
+277-->[com.google.maps.android:android-maps-utils:0.4.3] C:\Users\Kiran\.gradle\caches\8.13\transforms\5f8dddd32bb99e400f56a1f5b4590754\transformed\jetified-android-maps-utils-0.4.3\AndroidManifest.xml:10:13-66
+278
+279        <receiver
+279-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:29:9-40:20
+280            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+280-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:30:13-78
+281            android:exported="true"
+281-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:31:13-36
+282            android:permission="com.google.android.c2dm.permission.SEND" >
+282-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:32:13-73
+283            <intent-filter>
+283-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:33:13-35:29
+284                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+284-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:34:17-81
+284-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:34:25-78
+285            </intent-filter>
+286
+287            <meta-data
+287-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:37:13-39:40
+288                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+288-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:38:17-92
+289                android:value="true" />
+289-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:39:17-37
+290        </receiver>
+291        <!--
+292             FirebaseMessagingService performs security checks at runtime,
+293             but set to not exported to explicitly avoid allowing another app to call it.
+294        -->
+295        <service
+295-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:46:9-53:19
+296            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+296-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:47:13-82
+297            android:directBootAware="true"
+297-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:48:13-43
+298            android:exported="false" >
+298-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:49:13-37
+299            <intent-filter android:priority="-500" >
+299-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:222:13-224:29
+300                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+300-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:223:17-78
+300-->D:\Sai\Mobile_GPMS_Prototype.saibabu\app\src\main\AndroidManifest.xml:223:25-75
+301            </intent-filter>
+302        </service>
+303        <service
+303-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:54:9-63:19
+304            android:name="com.google.firebase.components.ComponentDiscoveryService"
+304-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:55:13-84
+305            android:directBootAware="true"
+305-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\cf4f96479a79c2683c999ee06d0fe3cc\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+306            android:exported="false" >
+306-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:56:13-37
+307            <meta-data
+307-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:57:13-59:85
+308                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+308-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:58:17-122
+309                android:value="com.google.firebase.components.ComponentRegistrar" />
+309-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:59:17-82
+310            <meta-data
+310-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:60:13-62:85
+311                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+311-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:61:17-119
+312                android:value="com.google.firebase.components.ComponentRegistrar" />
+312-->[com.google.firebase:firebase-messaging:24.1.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\be885c18cb5cdafd92cdbb36ba64da1e\transformed\jetified-firebase-messaging-24.1.0\AndroidManifest.xml:62:17-82
+313            <meta-data
+313-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\781bda2f55755263723992b6f81bed4c\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:15:13-17:85
+314                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+314-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\781bda2f55755263723992b6f81bed4c\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:16:17-130
+315                android:value="com.google.firebase.components.ComponentRegistrar" />
+315-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\781bda2f55755263723992b6f81bed4c\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:17:17-82
+316            <meta-data
+316-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\781bda2f55755263723992b6f81bed4c\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:18:13-20:85
+317                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+317-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\781bda2f55755263723992b6f81bed4c\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:19:17-127
+318                android:value="com.google.firebase.components.ComponentRegistrar" />
+318-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\781bda2f55755263723992b6f81bed4c\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:20:17-82
+319            <meta-data
+319-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\b1aa3c90f0ef6a78c200d6e2c16ad16b\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+320                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+320-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\b1aa3c90f0ef6a78c200d6e2c16ad16b\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+321                android:value="com.google.firebase.components.ComponentRegistrar" />
+321-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\b1aa3c90f0ef6a78c200d6e2c16ad16b\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+322            <meta-data
+322-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\cf4f96479a79c2683c999ee06d0fe3cc\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+323                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+323-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\cf4f96479a79c2683c999ee06d0fe3cc\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+324                android:value="com.google.firebase.components.ComponentRegistrar" />
+324-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\cf4f96479a79c2683c999ee06d0fe3cc\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+325            <meta-data
+325-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\677e69f8ae6392fe8985eb1c51886355\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:25:13-27:85
+326                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+326-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\677e69f8ae6392fe8985eb1c51886355\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:26:17-115
+327                android:value="com.google.firebase.components.ComponentRegistrar" />
+327-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\677e69f8ae6392fe8985eb1c51886355\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:27:17-82
+328        </service>
+329
+330        <activity
+330-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\3639433aae7d99a9699fdcdfa3f9f38c\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+331            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+331-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\3639433aae7d99a9699fdcdfa3f9f38c\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+332            android:exported="false"
+332-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\3639433aae7d99a9699fdcdfa3f9f38c\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+333            android:theme="@android:style/Theme.Translucent.NoTitleBar" /> <!-- The services will be merged into the manifest of the hosting app. -->
+333-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\3639433aae7d99a9699fdcdfa3f9f38c\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+334        <service
+334-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:20:9-27:19
+335            android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService"
+335-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:21:13-94
+336            android:enabled="false"
+336-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:22:13-36
+337            android:exported="true" >
+337-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:23:13-36
+338            <meta-data
+338-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:24:13-26:41
+339                android:name="com.google.android.play.core.assetpacks.versionCode"
+339-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:25:17-83
+340                android:value="20202" />
+340-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:26:17-38
+341        </service>
+342        <service
+342-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:28:9-32:56
+343            android:name="com.google.android.play.core.assetpacks.ExtractionForegroundService"
+343-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:29:13-95
+344            android:enabled="false"
+344-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:30:13-36
+345            android:exported="false"
+345-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:31:13-37
+346            android:foregroundServiceType="dataSync" />
+346-->[com.google.android.play:asset-delivery:2.2.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\caf24bd6792a7eb547b46620c2bb0278\transformed\jetified-asset-delivery-2.2.2\AndroidManifest.xml:32:13-53
+347
+348        <provider
+348-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\cf4f96479a79c2683c999ee06d0fe3cc\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+349            android:name="com.google.firebase.provider.FirebaseInitProvider"
+349-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\cf4f96479a79c2683c999ee06d0fe3cc\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+350            android:authorities="com.leadwinner.gpms_upsida.firebaseinitprovider"
+350-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\cf4f96479a79c2683c999ee06d0fe3cc\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+351            android:directBootAware="true"
+351-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\cf4f96479a79c2683c999ee06d0fe3cc\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+352            android:exported="false"
+352-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\cf4f96479a79c2683c999ee06d0fe3cc\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+353            android:initOrder="100" />
+353-->[com.google.firebase:firebase-common:21.0.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\cf4f96479a79c2683c999ee06d0fe3cc\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+354        <provider
+354-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\809acbc7c01b6583e5f103b9302a327b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+355            android:name="androidx.startup.InitializationProvider"
+355-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\809acbc7c01b6583e5f103b9302a327b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+356            android:authorities="com.leadwinner.gpms_upsida.androidx-startup"
+356-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\809acbc7c01b6583e5f103b9302a327b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+357            android:exported="false" >
+357-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\809acbc7c01b6583e5f103b9302a327b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+358            <meta-data
+358-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\809acbc7c01b6583e5f103b9302a327b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+359                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+359-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\809acbc7c01b6583e5f103b9302a327b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+360                android:value="androidx.startup" />
+360-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\809acbc7c01b6583e5f103b9302a327b\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+361            <meta-data
+361-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\6a141186d25143d4e48214a0576228d5\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+362                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+362-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\6a141186d25143d4e48214a0576228d5\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+363                android:value="androidx.startup" />
+363-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Kiran\.gradle\caches\8.13\transforms\6a141186d25143d4e48214a0576228d5\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+364            <meta-data
+364-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+365                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+365-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+366                android:value="androidx.startup" />
+366-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+367        </provider>
+368
+369        <service
+369-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\6bbed4caf9da6c86e0be1065a40486c1\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:28:9-34:19
+370            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+370-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\6bbed4caf9da6c86e0be1065a40486c1\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:29:13-103
+371            android:exported="false" >
+371-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\6bbed4caf9da6c86e0be1065a40486c1\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:30:13-37
+372            <meta-data
+372-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\6bbed4caf9da6c86e0be1065a40486c1\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:31:13-33:39
+373                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+373-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\6bbed4caf9da6c86e0be1065a40486c1\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:32:17-94
+374                android:value="cct" />
+374-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\6bbed4caf9da6c86e0be1065a40486c1\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:33:17-36
+375        </service>
+376        <service
+376-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\537fa5b2cbe3a92b03f32cd09cab2eb7\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:26:9-30:19
+377            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+377-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\537fa5b2cbe3a92b03f32cd09cab2eb7\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:27:13-117
+378            android:exported="false"
+378-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\537fa5b2cbe3a92b03f32cd09cab2eb7\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:28:13-37
+379            android:permission="android.permission.BIND_JOB_SERVICE" >
+379-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\537fa5b2cbe3a92b03f32cd09cab2eb7\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:29:13-69
+380        </service>
+381
+382        <receiver
+382-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\537fa5b2cbe3a92b03f32cd09cab2eb7\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:32:9-34:40
+383            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+383-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\537fa5b2cbe3a92b03f32cd09cab2eb7\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:33:13-132
+384            android:exported="false" />
+384-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Kiran\.gradle\caches\8.13\transforms\537fa5b2cbe3a92b03f32cd09cab2eb7\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:34:13-37
+385        <receiver
+385-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+386            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+386-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+387            android:directBootAware="false"
+387-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+388            android:enabled="true"
+388-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+389            android:exported="true"
+389-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+390            android:permission="android.permission.DUMP" >
+390-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+391            <intent-filter>
+391-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+392                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+392-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+392-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+393            </intent-filter>
+394            <intent-filter>
+394-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+395                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+395-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+395-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+396            </intent-filter>
+397            <intent-filter>
+397-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+398                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+398-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+398-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+399            </intent-filter>
+400            <intent-filter>
+400-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+401                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+401-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+401-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Kiran\.gradle\caches\8.13\transforms\d2a2d1b814f753f46c29f5ecaec3fdf5\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+402            </intent-filter>
+403        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+404        <activity
+404-->[com.google.android.play:core-common:2.0.4] C:\Users\Kiran\.gradle\caches\8.13\transforms\4bd7609fea84926cd79d76239807b676\transformed\jetified-core-common-2.0.4\AndroidManifest.xml:14:9-18:65
+405            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+405-->[com.google.android.play:core-common:2.0.4] C:\Users\Kiran\.gradle\caches\8.13\transforms\4bd7609fea84926cd79d76239807b676\transformed\jetified-core-common-2.0.4\AndroidManifest.xml:15:13-93
+406            android:exported="false"
+406-->[com.google.android.play:core-common:2.0.4] C:\Users\Kiran\.gradle\caches\8.13\transforms\4bd7609fea84926cd79d76239807b676\transformed\jetified-core-common-2.0.4\AndroidManifest.xml:16:13-37
+407            android:stateNotNeeded="true"
+407-->[com.google.android.play:core-common:2.0.4] C:\Users\Kiran\.gradle\caches\8.13\transforms\4bd7609fea84926cd79d76239807b676\transformed\jetified-core-common-2.0.4\AndroidManifest.xml:17:13-42
+408            android:theme="@style/Theme.PlayCore.Transparent" />
+408-->[com.google.android.play:core-common:2.0.4] C:\Users\Kiran\.gradle\caches\8.13\transforms\4bd7609fea84926cd79d76239807b676\transformed\jetified-core-common-2.0.4\AndroidManifest.xml:18:13-62
+409    </application>
+410
+411</manifest>

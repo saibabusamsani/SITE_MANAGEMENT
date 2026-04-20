@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.leadwinner.gpms_upsida.app-mergeDebugResources-54:/values-xxxhdpi-v4/values-xxxhdpi-v4.xml",
+            "map": [
+                {
+                    "source": "D:\\Sai\\Mobile_GPMS_Prototype.saibabu\\app\\src\\main\\res\\values-xxxhdpi\\dimens.xml",
+                    "from": {
+                        "startLines": "2,3,6,8,9,7,10",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "90,149,241,333,379,288,432",
+                        "endColumns": "57,55,45,44,51,43,39",
+                        "endOffsets": "143,200,282,373,426,327,467"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,113,169,215,260,312,356",
+                        "endColumns": "57,55,45,44,51,43,39",
+                        "endOffsets": "108,164,210,255,307,351,391"
+                    }
+                }
+            ]
+        }
+    ]
+}

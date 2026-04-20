@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/info"
+        android:icon="@drawable/ic_info"
+        android:orderInCategory="80"
+        android:title="@string/info"
+        app:showAsAction="always">
+        <menu>
+
+            <item
+                android:id="@+id/count"
+                android:title="@string/count_c"
+                app:showAsAction="always" />
+
+            <item
+                android:id="@+id/number"
+                android:title="@string/number_n"
+                app:showAsAction="always" />
+
+            <item
+                android:id="@+id/length"
+                android:title="@string/length_l"
+                app:showAsAction="always" />
+
+            <item
+                android:id="@+id/breadth"
+                android:title="@string/breadth_b"
+                app:showAsAction="always" />
+            <item
+                android:id="@+id/height"
+                android:title="@string/height_h"
+                app:showAsAction="always" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/log"
+        android:icon="@drawable/ic_log"
+        android:orderInCategory="80"
+        android:title="@string/info"
+        app:showAsAction="always"/>
+
+    <item
+        android:id="@+id/doc"
+        android:icon="@drawable/ic_file_new"
+        android:orderInCategory="80"
+        android:title="@string/documents"
+        app:showAsAction="always"/>
+</menu>

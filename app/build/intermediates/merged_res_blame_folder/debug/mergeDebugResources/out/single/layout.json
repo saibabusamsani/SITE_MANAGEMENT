@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.leadwinner.gpms_upsida.app-mergeDebugResources-55:/layout/pending_count_list.xml",
+        "source": "com.leadwinner.gpms_upsida.app-main-58:/layout/pending_count_list.xml"
+    },
+    {
+        "merged": "com.leadwinner.gpms_upsida.app-mergeDebugResources-55:/layout/pending_count_details_list.xml",
+        "source": "com.leadwinner.gpms_upsida.app-main-58:/layout/pending_count_details_list.xml"
+    },
+    {
+        "merged": "com.leadwinner.gpms_upsida.app-mergeDebugResources-55:/layout/nodata_found_layout.xml",
+        "source": "com.leadwinner.gpms_upsida.app-main-58:/layout/nodata_found_layout.xml"
+    },
+    {
+        "merged": "com.leadwinner.gpms_upsida.app-mergeDebugResources-55:/layout/create_failure_dialog.xml",
+        "source": "com.leadwinner.gpms_upsida.app-main-58:/layout/create_failure_dialog.xml"
+    },
+    {
+        "merged": "com.leadwinner.gpms_upsida.app-mergeDebugResources-55:/layout/create_contactsupport_dailog.xml",
+        "source": "com.leadwinner.gpms_upsida.app-main-58:/layout/create_contactsupport_dailog.xml"
+    },
+    {
+        "merged": "com.leadwinner.gpms_upsida.app-mergeDebugResources-55:/layout/bindinglist.xml",
+        "source": "com.leadwinner.gpms_upsida.app-main-58:/layout/bindinglist.xml"
+    }
+]

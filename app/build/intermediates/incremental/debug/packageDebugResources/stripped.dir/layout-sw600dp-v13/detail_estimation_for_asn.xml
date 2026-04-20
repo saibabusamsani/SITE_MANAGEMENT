@@ -1,0 +1,212 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/layout_root"
+    android:background="@color/background">
+
+    <RelativeLayout
+        android:id="@+id/detailed_view_Rl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <EditText
+        android:id="@+id/search_et"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:hint="@string/search"
+        android:textColorHint="@color/grey_table_header"
+        android:drawableRight="@drawable/ic_search"
+        android:imeOptions="actionSearch"
+        android:inputType="text"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/header_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:layout_below="@+id/search_et"
+        android:gravity="center_horizontal"
+        android:text="@string/boq"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:textColor="@color/white"
+        android:visibility="gone" />
+    <TextView
+        android:layout_alignParentRight="true"
+        android:id="@+id/preface_view_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/header_tv"
+        android:layout_marginTop="10dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+        android:layout_marginRight="10dp"
+        android:text="@string/preface_Details"
+        android:gravity="center_horizontal"
+        android:background="@color/blue_button"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="@color/white" />
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/typeOfItems"
+        android:layout_below="@+id/preface_view_tv"
+        android:background="@color/white"
+        app:tabTextColor="@color/black"
+        app:tabSelectedTextColor="@color/colorPrimary"
+        app:tabIndicatorColor="@color/colorPrimary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="5dp"
+        app:tabGravity="fill"
+        app:tabMode="fixed"
+        app:tabMaxWidth="0dp" />
+
+    <TextView
+        android:id="@+id/work_name_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/typeOfItems"
+        android:layout_marginTop="5dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:visibility="gone"
+        android:gravity="center_horizontal"
+        android:textStyle="bold"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="@color/blue_button" />
+
+    <ListView
+        android:id="@android:id/list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/work_name_tv"
+        android:divider="@color/white"
+        android:dividerHeight="0.1dp"
+        android:transitionGroup="true"
+        android:scrollbars="vertical" />
+
+    <!--
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@android:id/list"
+        android:id="@+id/dot_lines_ll"
+        >
+        <View
+            android:layout_width="100dp"
+            android:layout_height="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_gravity="center"
+            android:background="@drawable/horizontal_dashed_line"
+            >
+        </View>
+
+      &lt;!&ndash;  <View
+            android:layout_width="100dp"
+            android:layout_height="10dp"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center"
+
+            android:layout_marginTop="20dp"
+            android:background="@drawable/horizontal_dashed_line"
+            >
+        </View>
+
+        <View
+            android:layout_width="100dp"
+            android:layout_height="10dp"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center"
+
+            android:layout_marginTop="20dp"
+            android:background="@drawable/horizontal_dashed_line"
+            >
+        </View>
+
+        <View
+            android:layout_width="100dp"
+            android:layout_height="10dp"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/horizontal_dashed_line"
+            >
+        </View>&ndash;&gt;
+    </LinearLayout>
+-->
+
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/detailed_estimation_view_btn"
+        android:text="Click Here To View Full Detail Estimation"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="20dp"
+        android:visibility="gone"
+        android:background="@color/blue_button"
+        android:textColor="@color/white"
+        android:layout_below="@android:id/list"
+        />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:id="@+id/divider_v"
+        android:layout_centerHorizontal="true"
+        android:background="@color/white"
+        android:layout_marginTop="10dp"
+        android:visibility="gone"
+        android:layout_below="@+id/detailed_estimation_view_btn" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/provision_view_ll"
+        android:orientation="vertical"
+        android:layout_below="@+id/divider_v" />
+
+
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        style="?android:attr/progressBarStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_centerInParent="true" />
+
+    <TextView
+        android:id="@+id/msg_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:layout_centerInParent="true"
+        android:visibility="gone"
+        android:text="@string/no_data" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/filter_fab"
+        app:backgroundTint="#9915436E"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:clickable="true"
+        android:src="@drawable/ic_filter"
+        android:visibility="gone"
+        android:focusable="true" />
+
+
+</RelativeLayout>
+</RelativeLayout>

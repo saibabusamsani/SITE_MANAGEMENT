@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    android:paddingBottom="20dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/label_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:padding="5dp"
+        android:textAppearance="?android:textAppearanceMedium" />
+
+    <EditText
+        android:id="@+id/non_editable_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="5dp"
+        android:textColor="@color/grey_action_bar"
+        android:enabled="false"
+        android:maxLength="200"
+        android:textAppearance="?android:textAppearanceMedium" />
+
+    <EditText
+        android:id="@+id/editable_tv"
+        android:layout_width="match_parent"
+        android:textColor="@color/black"
+        android:padding="5dp"
+        android:imeOptions="flagNoExtractUi"
+        android:textAppearance="?android:textAppearanceMedium"
+        android:background="@android:drawable/editbox_background_normal"
+        android:maxLength="200"
+        android:layout_height="wrap_content" />
+</LinearLayout>

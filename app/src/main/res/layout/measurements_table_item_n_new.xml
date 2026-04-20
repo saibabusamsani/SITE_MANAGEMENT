@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center_horizontal"
+    android:background="@color/background">
+
+    <TableLayout
+        android:id="@+id/single_measurement_tl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/button_stroke">
+
+        <TableRow
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="1dp">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:background="@color/white"
+                android:layout_height="match_parent">
+                <CheckBox
+                    android:visibility="gone"
+                    android:id="@+id/checkBoxMeasurement"
+                    android:background="@color/white"
+                    android:layout_width="30dp"
+                    android:layout_height="match_parent"
+                    />
+
+            </LinearLayout>
+
+
+            <EditText
+                android:id="@+id/serial_no_et"
+                android:layout_width="50dp"
+                android:layout_height="match_parent"
+                android:layout_marginRight="1dp"
+                android:background="@drawable/edittext_white"
+                android:imeOptions="flagNoExtractUi"
+                android:inputType="number|numberDecimal"
+                android:padding="5dp"
+                android:enabled="false"
+                android:visibility="gone"
+                android:textColor="@color/black"/>
+            <EditText
+                android:id="@+id/description_et"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginRight="1dp"
+                android:background="@drawable/edittext_white"
+                android:ems="9"
+                android:focusableInTouchMode="false"
+                android:imeOptions="flagNoExtractUi"
+                android:longClickable="false"
+                android:padding="5dp"
+                android:singleLine="true"
+                android:textColor="@color/black" />
+
+            <EditText
+                android:id="@+id/count_et"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginRight="1dp"
+                android:background="@drawable/edittext_white"
+                android:ems="5"
+                android:imeOptions="flagNoExtractUi"
+                android:inputType="number|numberDecimal"
+                android:padding="5dp"
+                android:text="1"
+                android:textColor="@color/black">
+
+                <requestFocus />
+            </EditText>
+
+            <EditText
+                android:id="@+id/numbers_et"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginRight="1dp"
+                android:background="@drawable/edittext_white"
+                android:ems="5"
+                android:imeOptions="flagNoExtractUi"
+                android:inputType="number|numberDecimal"
+                android:padding="5dp"
+                android:text="1"
+                android:textColor="@color/black">
+            </EditText>
+
+            <EditText
+                android:id="@+id/row_wise_quantity_et"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginRight="1dp"
+                android:background="@drawable/edittext_white"
+                android:ems="5"
+                android:enabled="false"
+                android:inputType="number|numberDecimal"
+                android:nextFocusDown="@+id/numbers_et"
+                android:padding="5dp"
+                android:text="1"
+                android:textColor="@color/black" />
+
+
+            <!--<TextView
+                android:id="@+id/add_measurement_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="5dp"
+                android:background="@drawable/ic_add" />-->
+            <!--<LinearLayout
+                android:id="@+id/delete_measurement_ll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginRight="1dp"
+                android:background="@color/blue_button"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/delete_measurement_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:background="@drawable/ic_delete" />
+
+            </LinearLayout>-->
+
+            <ImageView
+                android:id="@+id/delete_measurement_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginRight="1dp"
+                android:src="@drawable/ic_mb_delete" />
+
+            <ImageView
+                android:id="@+id/add_measurement_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginRight="1dp"
+                android:src="@drawable/ic_mb_add_measurement" />
+
+            <ImageView
+                android:id="@+id/add_deviation_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/ic_mb_add_deduction" />
+            <ImageView
+                android:id="@+id/copy_row_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:visibility="gone"
+                android:src="@drawable/ic_copy_row" />
+
+            <ImageView
+                android:id="@+id/comment_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:visibility="gone"
+                />
+
+            <!--<LinearLayout
+                android:id="@+id/add_measurement_ll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="1dp"
+                android:background="@color/blue_button"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/add_measurement_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:background="@drawable/ic_add" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/add_deviation_ll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="1dp"
+                android:background="@color/blue_button"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/add_deviation_tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="5dp"
+                    android:background="@drawable/ic_info" />
+            </LinearLayout>-->
+
+        </TableRow>
+    </TableLayout>
+</HorizontalScrollView>

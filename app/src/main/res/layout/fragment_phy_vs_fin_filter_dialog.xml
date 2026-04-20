@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="6dp"
+        android:layout_marginLeft="6dp"
+        android:layout_marginRight="6dp"
+        android:paddingBottom="20dp"
+        android:background="@drawable/custom_spinner"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="53dp"
+            android:background="@color/transparent_black"
+            android:padding="10dp"
+            android:text="Filter"
+            android:textSize="18sp"
+            android:textColor="@android:color/white" />
+
+        <ListView
+            android:id="@+id/physical_financial_filter_lv"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="#2d2b2b"
+            android:dividerHeight="0.1dp"
+            android:orientation="vertical">
+        </ListView>
+
+        </LinearLayout>
+
+</RelativeLayout>

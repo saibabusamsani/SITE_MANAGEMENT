@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:gravity="center"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <ListView
+        android:id="@+id/list_view"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/white" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_margin="5dp"
+        android:layout_gravity="center|bottom"
+        android:gravity="bottom"
+        android:id="@+id/ll_comments"
+        android:weightSum="1"
+        android:orientation="horizontal">
+
+
+        <EditText
+            android:id="@+id/comment_et"
+            android:layout_width="0dp"
+            android:maxLines="3"
+            android:layout_height="match_parent"
+            android:layout_weight="0.8"
+            android:maxLength="250"
+            android:background="@drawable/comments_edittext"/>
+
+        <ImageView
+            android:id="@+id/send_iv"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.2"
+            android:background="@drawable/sent" />
+
+    </LinearLayout>
+
+</LinearLayout>

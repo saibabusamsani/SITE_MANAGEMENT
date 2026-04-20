@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/doclist"
+        app:showAsAction="always"
+        android:icon="@drawable/ic_file_new"
+        android:orderInCategory="100"
+        android:title="@string/menu" />
+   <!-- <item
+        android:id="@+id/alert_messages"
+        app:showAsAction="always"
+        android:icon="@drawable/ic_comment"
+        android:orderInCategory="100"
+        android:title="@string/new1" />-->
+</menu>

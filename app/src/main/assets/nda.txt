@@ -1,0 +1,99 @@
+﻿
+NON-DISCLOSURE AGREEMENT
+
+
+1.	Definitions:	
+ 	
+1.1. 'Purpose' shall mean:
+1.1.1. any discussions and negotiations between or within the Parties concerning or in connection with the establishment of  a business relationship between the Parties: and thereafter 
+1.1.2. activities relating to a business relationship between the Parties
+1.2. Confidential Information: (hereinafter referred to as "Cr) Shall mean
+1.2.1. Anyand all technical and nontechnical information disclosed to the “Recepient” during the term of this agreement and labeled at the time of such disclosure as 'Confidential” or bearing a similar legend and all other information that the recipient knew or reasonably should have known, was the CI Of the discloser.
+1.2.2. CI may also Include Information disclosed to a party by third parties at the direction of a Disclosing Party.
+1.23. “CI” includes, without limitation, information regarding:
+1.2.3.1. know-how. designs. Processes. programs. techniques, formulae. inventions, discoveries. developments. Improvements, computer source and object code, plans for research and development. other works of authorship.
+1.2.3.2. products, facilities, business, techniques, trade secrets, ideas.
+1.23,3. marketing and business plans, suppliers and customers,
+1.23.4. financial statements, budgets, contracts, prices, data
+1.2.3.5. Compensation, Skills and other matters of Disclosers employees. contractors and agents.
+1.2.3.6. Existence or particulars of any business discussions, negotiations, or agreements between Discloser and Recipient or any third party/parties,
+1.2.3.7. Any other technical commercial, marketing, financial and HR matters.
+Whether disclosed in the form of oral disclosure, demonstration, device model,  sample of any kind, computer program magnetic medium, document,  specification, circuit diagram, drawing visual obser¬vation, of the aforesaid or otherwise.
+2.	Confidentiality Obligates:
+2.1. The Recipient shall keep all Information received from the Discloser in whatever form as strictly confidential and shall not disclose it to third parties, except as otherwise allowed under this Agreement and not without the explicit prior written consent of the Discloser
+2.2. The Discloser recognizes that the Recipient is part of an organisation of multiple legal entities in several jurisdictions and that it may be necessary for it to provide Information to its Associated Com¬panies (as defined below). 
+For this purpose, the discloser agrees that the Recipient may disclose CI to its Associated Companies but only to the extent that such Associated Company has a need to know In order to analyze, evaluate and carry out the Purpose.
+ Disclosure by or to an Associated Company of the Recipient shall be deemed to be a disclosure by or to the Recipient as applicable. The Recipient shall be responsible for the observance and performance by all of its Associated Companies, of the terms and conditions of this Agreement. For the purpose of this Clause, the term "Associated Company" shall mean a company
+ 
+
+
+2.2.1. which owns or controls, directly or indirectly, more than 50% of the voting stock of the Recipientor 
+2.2.2. of which more than 50% of the voting stock is owned or controlled directly or indirectly", by the Recipientor
+
+2.2.3. of which more than 50% of the voting stock is owned or controlled directly or indirectly, by any company mentioned in 5.1 above.
+2.3. The Recipient may disclose Information to its sub-contractors but only to the extent that such subcontractor has a need to know for the purpose of analyzing, evaluating and carrying out the Pur pose, provided that such sub-contractor accepts confidentiality obligations as contained in this Agreement
+
+2.4. The Recipient shall safeguard the “Cl” using the same degree of care as it uses to safeguard Its own confidential and proprietary information and using always atleast reasonable care and the Informa¬tion shall not be utilised or reproduced or referred to by the Recipient for any purpose other than the above mentioned Purpose
+2.5. Subject to the foregoing the Recipient shall restrict access to the Information received from the Discloser only to those of its employes or authorized representatives to "whom such access is notes  necessary  for analyzing, evaluating and carrying out the Purpose provided such employees or authorized representatives are advised of the obligations assumed herein and have signed the confidentiality agreements containing or are otherwise bound by., confidentiality obligations at least as restrictive as those contained herein .However, the Recipient retains full liability for any breach by them.
+2.6. Upon discovery by the Recipient of any unauthorised disclosure of Information in its possession, the Repent shall use its best endeavors to prevent any further disclosure or unauthorised use thereof and immediately notify the Disclosergiving the Disclosing Party sufficient notification period to appeal and the opportunity to prevent disclosure.
+2.7. Use the Discloses CI for no purpose other than the Permitted Use.
+2.8. The Discloser agrees that it will not communicate any information to the recipient in violation of the proprietary rights of any third party.
+
+3.	Exclusions: The aforementioned Confidentiality Obligations shall not covey any information which, as shown by the Recipient
+3.1. at the time of disclosure is in the public domain or after disclosure becomes part of the public domain by publication of otherwise through no breach of this Agreement by the Recipient or 
+3.2. was in Recipient's possession free of any obligation of confidentiality, price to the time it was communicated to Recipient by the Discloser or
+3.3. was rightfully received by the Recipient prior to or after the time of disclosure here under from a third person or entity Imposing no obligation of confidentiality, or
+3.4. was independently developed by the Recipient its employees or agents, without reference or access to any Information of the Discloser, as can be proven by written records.
+3.6 is necessary to disclose in order to comply by law, with a court order or with a Government Agency or regulatory body or any recognized stock exchange, having the authority to regulate 
+
+the bus¬iness of the Receiving Party after, so far as is reasonably practical giving the Disclosing Party sufficient notification period to appeal and the opportunity to prevent disclosure.
+
+3.6. was communicated by Discloser to an unaffiliated third party free of any obligation of confidence.
+
+4.	No License Granted:
+
+“CI” is and shall remain the sole property of Discloser. Recipient recognizes and agrees that nothing contained in this Agreement shall be construed as granting any property rights, by license or otherwise. Relating to any of Discloses CI or to any invention or any patent, copyright trademark, or other intellectual property rights that has issued ethic may issue, based on such Cl. Recipient shall not  make,
+have  made, use or sell for any purpose any product or other item using, incorporating or deriving from any of Discloses Cl. Neither this Agreement nor the disclosure of any Cl here undershall result in any obligation on the part of either Party to enter into  with the other or license any products or services to the others to require either Party to disclose any particular CI. Nothing in this Agreement creates or shall be deemed to create any employment. Joint venture or agency between the Parties. None of the information which may be disclosed or exchanged by the Discloser, shall constitute any representation, warranty, assurance, guarantee or other inducement by either party to the other of any kind in particular, with respect to the non infringement of trade marks, patents, copyrights or any other intellectual property rights, or other rights of third parties.
+
+5.	Return of Information:
+All proprietary Information supplied to and/or collected by the Receiving Party under the terms of this Agreement is and shall remain the property of the disclosure. Upon termination of this Agreement, or upon written request of Discloser, Recipient will
+5.1. Cease any use of Discloses Cl and
+5.2. Promptly return to Discloser all documents and other tangible materials containing any portion of or summary of Discloses CI and all copies thereof.
+5.3. At Disclosers request, an officer of Recipient sum provide a certificate attesting compliance with the foregoing,within 15 days of such request.
+Return of the proprietary information and the modification of any materials in its possession or control which embody the proprietary Information, shall not release the Recipient from its obligations under the terms of this Agreement.
+6.	Restrictions:
+Recipient will not reproduce the Disclosers CI In any form except as required for the Permitted Use. Any copy of any of Disclosers CI remains the propertyof Discloser and will contain all confidential or proprietary notices or legends that appear on the original, unless otherwise authorized in writing by Discloser. Recipient acknowledges that Disclosers software programs contain valuable CI and agrees that it will  not modify, reverse engineer, decompile. create other works from, or disassemblearry software programs contained in the CI unless otherwise authorized in writing by Disclosure.
+ 
+
+
+7.	Term and Termination:
+7.1. This Agreement shall govern the communications relating to the Information between the parties hereto during the period of one year from the latest date of signature of this Agreement or until such time as the present Agreement is expressly superseded by a subsequent agreement between the parties hereto, whichever is earlier. Not withstanding the above, either party may at any time terminate this Agreement by giving thirty (30) days' notice in writing to the other party.
+7.2. The obligations set forth in this non -disclosure Agreement shall bind the Recipient for a period of Three years from the dated disclosure of Information and such obligations shall survive the termination or earlier expiration of this Agreement.
+7.3,.This Agreement does not infer or create any partnership, agency, joint venture or similar type of relationship between the Discloser and the Recipient.
+8.	 No Assignment:The recipient shall not assign or transfer any rights, obligations or proprietaryinformation received under this Agreement without the prior  written consent of the Discloser and any attempted assignment, subcontract, delegation or transfer in violation of the foregoing WI be null and void. The terms of this Agreement sell be binding upon assignees.
+9.	No Waiver: Any failure by the Discloser in exercising any right, power or privilege hereunder shall not act as a waiver hereunder nor shall any single or partial exercise hereof preclude any further exer¬cise of any rights, power or privilege by the Discloser.
+10.Severability of any provision of this Agreement is, for any reason, held to beinvalid or unenforceable, the other provisions of this Agreement will be unimpaired and the invalid or unenforceable provi¬sion will be deemed modified so that it is valid and enforceable to the maximum extent permitted by law.
+11. Disclaimer:Discloser is providing “CI”  on 'AS IS' basis for use by Recipient at its own risk. To the maximum extent permitted by law,Discloser disclaims all warranties, whether express or implied or statutory, including without limitation any Implied warranties of tittle, non-infringement of third party rights., merchantability or fitness for a particular purpose.
+12.Injunctuve Relief: The Recipient acknowledges that its breach of this Agreement may cause irreparable damage to the Discloser for which monetary damages would not be an adequate remedy and agrees that the Discloser will be entitled to seek injunctive relief under this Agreement as well as such further relief as maybe granted by a court of competent jurisdiction. The rights and remedies provid¬ed to the Discloser herein are cumulative and in addition to any other rights and remedies available to the Discloser at law or in equity.
+13.Miscellaneous
+13.1. Entire Agreement This Agreement is the final complete and exclusive agreement of the Parties with respect to the subject matters hereof and supersede and merges all prior discussions between the Parties with respect to such matters. No modification of or amendment to this Agreement, or any waiver of any rights under this Agreement, will be effective unless in writing and signed by the parties.
+ 13.2. Notce: All notices and other communications between the Parties provided for in this Agreement shall be in English and in writing and shall be deemed to have been duly given and received when delivered by hand, facsimile or mailed first class.postage prepaid to the following addresses or to such other address or telephone number as to which notice has been duly given:
+
+
+If to Discloser LeadWinner Corp Pvt. Ltd..
+3-6.118/I. Street No. 18, Himayatnagar,
+Beside Chutneys Restaurant Lane.
+Hyderabad - 500 029
+Attention: (name of Official(designation)
+If to Recipient: As per the details provided in the End User Form.
+
+13.3. Governing Law.
+This Agreement is governed by and construed according to the laws applicable In Indian and the Parties submit to the jurisdiction of Courts in India.
+13.4. Arbitration:
+13.4.1. Refer to Arbitration: The Parties will strive to resolve any disputes arising hereunder amicably, within 30 days, failing which, all and any dispute or difference or controversy or clam arising, between the Parties, under, out of, or in connection with the present agreement and any subsequent amendments of this contract including without limitation, its formation validity, interpretation, perfor¬mance or breach termination, avoidance of this Agreement or any parts thereof, or its relevant documents, shall be referred to and finally settled by arbitration as envisaged here-in-below.
+13.4.2. Language: Arbitration than be conducted in English language.
+13.4.3. The arbitration award shall be final and binding on the parties.
+13.4.4. Contract Performance: During the period In which the dispute is being resolved the parties shall continue to perform all of the provisions the Contract which are not under dispute and which are able to be performed by the parties.
+13.4.5. Interim Relief: Notwithstanding anything contained herein either party may seek Interim or any equitable relief - temporary and/or permanent in any jurisdiction it deems fit. 13.46. The Arbitral Tribunal shall consist of a sole arbitrator, who shall be appointed with the reasonable consent of the Parties hereto.
+13.4.7. Arbitration law & Rules: The Arbitration shall be in accordance with the Arbitration rules of procedure of the Indian Arbitration and Conciliation Act. 1996, which was enacted as per UNCITRAL (United Nations Commission on International Trade Law) Model law on International Commercial  Arbitration of 1985 and Conciliation Rules of 1980, which the Parties declare to know and accept. 13.4.8. The venue: Arbitration proceedings shall be in Hyderabad, INDIA.
+

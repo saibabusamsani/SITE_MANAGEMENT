@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/more"
+        android:icon="@drawable/ic_menu_options"
+        android:orderInCategory="80"
+        android:title="@string/more"
+        app:showAsAction="always">
+        <menu>
+
+            <item
+                android:id="@+id/save"
+                android:icon="@drawable/ic_save_black"
+                android:title="@string/save_as_drafts"
+                android:visible="false"
+                app:showAsAction="always" />
+
+            <item
+                android:id="@+id/edit"
+                android:icon="@drawable/ic_action_edit"
+                android:title="@string/edit"
+                app:showAsAction="always" />
+
+            <item
+                android:id="@+id/calculate"
+                android:icon="@drawable/ic_calculator"
+                android:title="@string/calculate"
+                app:showAsAction="always" />
+        </menu>
+    </item>
+</menu>

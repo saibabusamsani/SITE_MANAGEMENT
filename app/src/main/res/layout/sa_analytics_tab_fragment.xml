@@ -1,0 +1,896 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/analytics_ll"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:weightSum="1">
+
+                <LinearLayout
+                    android:id="@+id/work_stages_ll"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/work_stages_tv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:background="@color/black"
+                        android:gravity="center_horizontal"
+                        android:padding="10dp"
+                        android:text="@string/work_stages"
+                        android:textAppearance="?android:attr/textAppearanceLarge"
+                        android:textColor="@color/blue_button"
+                        android:textStyle="bold" />
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginTop="0.5dp"
+                        android:layout_marginRight="5dp"
+                        android:layout_marginBottom="5dp"
+                        android:fadeScrollbars="false"
+                        android:scrollbarSize="3dp"
+                        android:scrollbarThumbHorizontal="@drawable/horizontal_scrollbar"
+                        android:scrollbars="horizontal">
+
+                        <TableLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+
+                            <TableRow
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content">
+
+                                <TextView
+                                    android:id="@+id/pre_inception"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/ready_for_inception"
+                                    android:textColor="@color/white" />
+
+                                <TextView
+                                    android:id="@+id/inceptionTv"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/ready_for_project_det"
+                                    android:textColor="@color/white" />
+                                <TextView
+                                    android:id="@+id/projectDetails"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/ready_for_project_det"
+                                    android:textColor="@color/white" />
+
+                                <TextView
+                                    android:id="@+id/preliminaryEstimateTv"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/ready_for_admin_sanction"
+                                    android:textColor="@color/white" />
+
+                                <TextView
+                                    android:id="@+id/administrativeSanctionDone"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/iwa"
+                                    android:textColor="@color/white" />
+                                <TextView
+                                    android:id="@+id/detailedEstimate"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/iwa"
+                                    android:textColor="@color/white" />
+
+                                <TextView
+                                    android:id="@+id/iwaTv"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/ready_for_tsn"
+                                    android:textColor="@color/white" />
+
+                                <TextView
+                                    android:id="@+id/tsnDoneTv"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/to_be_tender"
+                                    android:textColor="@color/white" />
+
+                                <TextView
+                                    android:id="@+id/tendersProcurementsTv"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/ready_for_loa"
+                                    android:textColor="@color/white" />
+
+                                <TextView
+                                    android:id="@+id/loaTv"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/ready_for_work_order"
+                                    android:textColor="@color/white" />
+
+                                <TextView
+                                    android:id="@+id/work_order"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/work_orders"
+                                    android:textColor="@color/white" />
+                                <TextView
+                                    android:id="@+id/agreementTv"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="@string/agreement_details"
+                                    android:textColor="@color/white" />
+                                <TextView
+                                    android:id="@+id/retenderWork"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:text="Retender"
+                                    android:textColor="@color/white" />
+
+                            </TableRow>
+
+                            <TableRow
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content">
+
+                                <TextView
+                                    android:id="@+id/pre_inceptionCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="7dp"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/inceptionTvCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="7dp"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/projectDetailsCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:gravity="center_horizontal"
+                                    android:padding="5dp"
+                                    android:textStyle="bold"
+                                    android:textColor="@color/white" />
+                                <TextView
+                                    android:id="@+id/preliminaryEstimateTvCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="7dp"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold"
+                                    />
+
+                                <TextView
+                                    android:id="@+id/administrativeSanctionDoneCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:gravity="center_horizontal"
+                                    android:textStyle="bold"
+                                    android:padding="5dp"
+                                    android:textColor="@color/white" />
+
+                                <TextView
+                                    android:id="@+id/detailedEstimateCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="7dp"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/iwaTvCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="7dp"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tsnDoneTvCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="7dp"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tendersProcurementsTvCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="7dp"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/loaTvCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="0.5dp"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="7dp"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/work_orderCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="7dp"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+                                <TextView
+                                    android:id="@+id/agreementCount"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="7dp"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/retenderCountTv"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:background="@color/black"
+                                    android:ems="7"
+                                    android:gravity="center_horizontal"
+                                    android:padding="7dp"
+                                    android:textAppearance="?android:attr/textAppearanceLarge"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold"
+                                    android:visibility="visible"/>
+
+
+                            </TableRow>
+                        </TableLayout>
+                    </HorizontalScrollView>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:background="@android:color/transparent"
+                    android:gravity="center_horizontal"
+                    android:padding="10dp"
+                    android:text="Overall works progress"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/blue_button"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="4"
+                        android:orientation="vertical">
+
+
+                        <com.github.mikephil.charting.charts.PieChart
+                            android:id="@+id/work_progress_piechart"
+                            android:layout_width="match_parent"
+                            android:layout_height="250dp"
+                            android:layout_marginLeft="5dp"
+                            android:layout_marginRight="5dp"
+                            android:background="@android:color/transparent" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginLeft="5dp"
+                            android:layout_marginRight="5dp"
+                            android:layout_marginBottom="5dp"
+                            android:background="@android:color/transparent"
+                            android:paddingBottom="5dp">
+
+                            <WebView
+                                android:id="@+id/work_progress_wv"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="@android:color/transparent"
+                                android:singleLine="false" />
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/category_details_ll"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center"
+                        android:layout_weight="6"
+                        android:gravity="center"
+                        android:orientation="vertical"></LinearLayout>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/total_tv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:background="@android:color/transparent"
+                    android:gravity="center_horizontal"
+                    android:padding="10dp"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginTop="0.5dp"
+                    android:layout_marginRight="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:fadeScrollbars="false"
+                    android:scrollbarSize="3dp"
+                    android:scrollbarThumbHorizontal="@drawable/horizontal_scrollbar"
+                    android:scrollbars="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:orientation="horizontal"
+                        android:visibility="gone">
+
+                        <LinearLayout
+                            android:layout_width="200dp"
+                            android:layout_height="100dp"
+                            android:layout_margin="10dp"
+                            android:background="#8E44AB"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/total_amount_tv"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginTop="20dp"
+                                android:text="Rs.5364544654654"
+                                android:textAppearance="?android:attr/textAppearanceLarge"
+                                android:textColor="@color/white" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:text="Total Amount"
+                                android:textAppearance="?android:attr/textAppearanceMedium"
+                                android:textColor="@color/white" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="200dp"
+                            android:layout_height="100dp"
+                            android:layout_margin="10dp"
+                            android:background="#50b96c"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/executed_amount_tv"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginTop="20dp"
+                                android:gravity="center"
+                                android:text="Rs.53645446"
+                                android:textAppearance="?android:attr/textAppearanceLarge"
+                                android:textColor="@color/white" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:text="Executed Amount"
+                                android:textAppearance="?android:attr/textAppearanceMedium"
+                                android:textColor="@color/white" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="200dp"
+                            android:layout_height="100dp"
+                            android:layout_margin="10dp"
+                            android:background="#e7412f"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/remaining_amount_tv"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginTop="20dp"
+                                android:text="Rs.5364544"
+                                android:textAppearance="?android:attr/textAppearanceLarge"
+                                android:textColor="@color/white" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:text="Remaining Amount"
+                                android:textAppearance="?android:attr/textAppearanceMedium"
+                                android:textColor="@color/white" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </HorizontalScrollView>
+
+
+                <TextView
+                    android:id="@+id/ward_lable"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:background="@android:color/transparent"
+                    android:gravity="center_horizontal"
+                    android:padding="10dp"
+                    android:text="@string/zone"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/blue_button"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+
+                <com.github.mikephil.charting.charts.BarChart
+                    android:id="@+id/zone_bc"
+                    android:layout_width="match_parent"
+                    android:layout_height="250dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:background="@android:color/transparent"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="@android:color/transparent"
+                    android:paddingBottom="5dp"
+                    android:visibility="gone">
+
+                    <WebView
+                        android:id="@+id/work_zone_wv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:singleLine="false" />
+                </LinearLayout>
+
+                <GridView
+                    android:id="@+id/workStagesList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone">
+
+                </GridView>
+
+                <LinearLayout
+                    android:id="@+id/ulb_wise_total_works_ll"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/division_label"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:background="@android:color/transparent"
+                        android:gravity="center_horizontal"
+                        android:padding="10dp"
+                        android:text="Divisions"
+                        android:textAppearance="?android:attr/textAppearanceLarge"
+                        android:textColor="@color/blue_button"
+                        android:textStyle="bold" />
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:background="@drawable/bg_title"
+                                android:orientation="horizontal">
+
+                                <TextView
+                                    android:layout_width="60dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="15dp"
+                                    android:gravity="center"
+                                    android:text="@string/serial_num"
+                                    android:textAppearance="?android:attr/textAppearanceMedium"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/division_label_1"
+                                    android:layout_width="170dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="15dp"
+                                    android:gravity="center"
+                                    android:text="@string/division"
+                                    android:textAppearance="?android:attr/textAppearanceMedium"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="110dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="15dp"
+                                    android:gravity="center"
+                                    android:text="@string/percentage_completed"
+                                    android:textAppearance="?android:attr/textAppearanceMedium"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="110dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="15dp"
+                                    android:gravity="center"
+                                    android:text="@string/total_works"
+                                    android:textAppearance="?android:attr/textAppearanceMedium"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:id="@+id/tv_wardLable_head"
+                                    android:layout_width="110dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="15dp"
+                                    android:gravity="center"
+                                    android:text="@string/no_of_subdivisions"
+                                    android:textAppearance="?android:attr/textAppearanceMedium"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="150dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="15dp"
+                                    android:text="@string/remaining_amount"
+                                    android:textAppearance="?android:attr/textAppearanceMedium"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold"
+                                    android:visibility="gone" />
+
+                                <TextView
+                                    android:layout_width="150dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="15dp"
+                                    android:text="@string/executed_amount"
+                                    android:textAppearance="?android:attr/textAppearanceMedium"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold"
+                                    android:visibility="gone" />
+
+
+                                <TextView
+                                    android:layout_width="120dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginRight="15dp"
+                                    android:gravity="center"
+                                    android:text="@string/view_more"
+                                    android:textAppearance="?android:attr/textAppearanceMedium"
+                                    android:textColor="@color/white"
+                                    android:textStyle="bold" />
+
+                            </LinearLayout>
+
+                            <ListView
+                                android:id="@+id/list"
+                                android:layout_width="match_parent"
+                                android:layout_height="200dp"
+                                android:orientation="vertical">
+
+                            </ListView>
+                        </LinearLayout>
+                    </HorizontalScrollView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/percentage_wise_works_progress_ll"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/percentage_wise_works_progress_tv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:background="@android:color/transparent"
+                        android:gravity="center_horizontal"
+                        android:padding="10dp"
+                        android:text="@string/precentage_wise_work"
+                        android:textAppearance="?android:attr/textAppearanceLarge"
+                        android:textColor="@color/blue_button"
+                        android:textStyle="bold" />
+
+                    <com.github.mikephil.charting.charts.HorizontalBarChart
+                        android:id="@+id/workwise_hbc"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:background="@drawable/white_border" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:layout_marginBottom="5dp"
+                        android:background="@android:color/transparent"
+                        android:paddingBottom="5dp">
+
+                        <WebView
+                            android:id="@+id/workwise_wv"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@android:color/transparent"
+                            android:singleLine="false" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:background="@android:color/transparent"
+                    android:gravity="center_horizontal"
+                    android:padding="10dp"
+                    android:text="Status of work"
+                    android:textAppearance="?android:attr/textAppearanceLarge"
+                    android:textColor="@color/blue_button"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+
+                <com.github.mikephil.charting.charts.PieChart
+                    android:id="@+id/work_status_piechart"
+                    android:layout_width="match_parent"
+                    android:layout_height="250dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:background="@android:color/transparent"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="@android:color/transparent"
+                    android:paddingBottom="5dp"
+                    android:visibility="gone">
+
+                    <WebView
+                        android:id="@+id/work_status_wv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:singleLine="false" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/stage_wise_works_ll"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/stage_wise_works_tv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:background="@android:color/transparent"
+                        android:gravity="center_horizontal"
+                        android:padding="10dp"
+                        android:text="@string/stage_wise_works"
+                        android:textAppearance="?android:attr/textAppearanceLarge"
+                        android:textColor="@color/blue_button"
+                        android:textStyle="bold" />
+
+                    <com.github.mikephil.charting.charts.PieChart
+                        android:id="@+id/work_stage_piechart"
+                        android:layout_width="match_parent"
+                        android:layout_height="250dp"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:background="@android:color/transparent" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:layout_marginBottom="5dp"
+                        android:background="@android:color/transparent"
+                        android:paddingBottom="5dp">
+
+                        <WebView
+                            android:id="@+id/work_stages_wv"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@android:color/transparent"
+                            android:singleLine="false" />
+                    </LinearLayout>
+                </LinearLayout>
+
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

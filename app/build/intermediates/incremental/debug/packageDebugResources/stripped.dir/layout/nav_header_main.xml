@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="5dp"
+    android:background="@color/grey_sidemenu_header">
+
+    <com.android.volley.toolbox.NetworkImageView
+        android:id="@+id/header_iv"
+        android:layout_width="200dp"
+        android:layout_height="100dp"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="40dp"
+        android:adjustViewBounds="true"
+        android:src="@drawable/gpms" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/header_iv">
+
+          <com.leadwinner.gpms_upsida.view.RoundImageView
+            android:id="@+id/employee_image"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_profile_place_holder" />
+
+        <TextView
+            android:id="@+id/magnitude_tv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/title_tv"
+            android:layout_marginBottom="10dp"
+            android:layout_marginTop="5dp"
+            android:textStyle="bold"
+            android:gravity="center_horizontal"
+            android:text="Govt project monitoring system"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:textColor="@color/blue_button" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    >
+    <LinearLayout
+        android:layout_above="@+id/footer"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+    <TextView
+        android:id="@+id/to_tv"
+        android:layout_width="match_parent"
+        android:background="@color/blue_button"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:padding="5dp"
+        android:text="Send Message"
+        android:layout_marginBottom="5dp" />
+
+    <EditText
+        android:id="@+id/message_tv"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/border_blue"
+        android:padding="5dp"
+        android:layout_gravity="top"
+        android:gravity="top"
+        android:hint="Enter text here"
+        android:maxLength="1000"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="@color/black" />
+<LinearLayout
+    android:layout_marginLeft="10dp"
+    android:layout_marginRight="10dp"
+    android:layout_marginBottom="10dp"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <Spinner
+        android:id="@+id/functionariesSpinner"
+        android:layout_weight="1.7"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:elevation="15dp"
+        android:background="@drawable/border_blue"
+        />
+    <TextView
+        android:id="@+id/addFunctionaries"
+        android:layout_marginLeft="15dp"
+        android:layout_weight="0.3"
+        android:text="Add"
+        android:padding="7dp"
+        android:gravity="center"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:textColor="@color/white"
+        android:background="@color/blue_button"
+        />
+    
+</LinearLayout>
+
+    <TextView
+        android:id="@+id/Funtionaries"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:padding="5dp"
+        android:text="@string/functionaries1"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="@color/black" />
+    <ListView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/functionaries"/>
+    </LinearLayout>
+
+  <LinearLayout
+      android:id="@+id/footer"
+      android:layout_alignParentBottom="true"
+      android:orientation="horizontal"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content">
+      <Button
+          android:layout_weight="1"
+          android:id="@+id/cancel_btn"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:textColor="@color/white"
+          android:background="@color/blue_button"
+          android:text="@string/cancel"
+          android:padding="5dp" />
+      <Button
+          android:id="@+id/send_btn"
+          android:layout_marginLeft="5dp"
+          android:layout_weight="1"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:textColor="@color/white"
+          android:background="@color/blue_button"
+          android:text="@string/send"
+          android:padding="5dp" />
+
+  </LinearLayout>
+</RelativeLayout>

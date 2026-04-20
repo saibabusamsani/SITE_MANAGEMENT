@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!--<item
+        android:id="@+id/select_ulb"
+        android:icon="@drawable/ic_select_ulb"
+        android:orderInCategory="80"
+        app:showAsAction="always"
+        android:title="@string/select_ulb"/>-->
+
+    <item
+        android:icon="@drawable/ic_info"
+        android:orderInCategory="80"
+        app:showAsAction="always"
+        android:title="@string/info">
+        <menu>
+           <!-- <item
+                android:id="@+id/select_ulb"
+                android:icon="@drawable/ic_select_ulb"
+                android:title="@string/select_ulb"
+                app:showAsAction="never" />-->
+            <item
+                android:icon="@drawable/ic_violet"
+                app:showAsAction="never"
+                android:title="@string/to_be_started" />
+            <item
+                android:icon="@drawable/ic_orange"
+                app:showAsAction="never"
+                android:title="@string/initialized" />
+            <item
+                android:icon="@drawable/ic_blue"
+                app:showAsAction="never"
+                android:title="@string/in_progress" />
+            <item
+                android:icon="@drawable/ic_red"
+                app:showAsAction="never"
+                android:title="@string/on_hold" />
+            <item
+                android:icon="@drawable/ic_green"
+                app:showAsAction="never"
+                android:title="@string/completed" />
+        </menu>
+    </item>
+
+</menu>

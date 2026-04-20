@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimary_toast">#3F51B5</color>
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorAccent">#75B0D3</color>
+    <color name="colorAccent1">#002372</color>
+    <color name="white">#ffffffff</color>
+    <color name="white_milky">#f9f6e0</color>
+    <color name="button_stroke">#c3c3c3</color>
+    <color name="edittext_pressed">#72b9f1</color>
+    <color name="grey_action_bar">#05124d</color>
+    <color name="grey_background">#838383</color>
+    <color name="black">#000000</color>
+    <color name="background">#000000</color>
+    <color name="green_camera_pic_count">#66FF99</color>
+    <color name="blue_button">#3AA4E2</color>
+    <color name="green_button">#3AE272</color>
+    <color name="orange_button">#FF7E34</color>
+    <color name="yellow_button">#FFFF00</color>
+    <color name="grey_table_header">#cccccc</color>
+    <color name="grey_table_header2">#A6A6A6</color>
+    <color name="grey_sidemenu_header">#F3F3F3</color>
+    <color name="transparent_black">#333333</color>
+    <color name="red">#C70000</color>
+    <color name="orange_light_background">#FFF4E5</color>
+    <color name="green_light_background">#BBF0A2</color>
+    <color name="green_dark">#31B75E</color>
+    <color name="grey">#D3D3D3</color>
+    <color name="yellow">#FFA20E</color>
+    <color name="orange">#da542e</color>
+
+    <color name="land_possession">#004080</color>
+    <color name="land_registration">#f701fa</color>
+
+    <color name="colorDangerButton">#FF5252</color>
+    <color name="light_white">#908d8e</color>
+    <color name="calculator_background">#bfbfbf</color>
+    <color name="calculator_color">#d9dfe4</color>
+    <color name="calculator_screen">#d1e3e7</color>
+    <color name="icons">#FFFFFF</color>
+    <color name="primary_text">#212121</color>
+
+    <!-- Screens background color-->
+
+    <!-- dots inactive colors -->
+    <color name="dot_dark_screen1">#9e9a9b</color>
+    <color name="dot_dark_screen2">#9e9a9b</color>
+    <color name="dot_dark_screen3">#9e9a9b</color>
+    <color name="dot_dark_screen4">#9e9a9b</color>
+
+    <!-- dots active colors -->
+    <color name="dot_light_screen1">#ffffff</color>
+    <color name="dot_light_screen2">#ffffff</color>
+    <color name="dot_light_screen3">#ffffff</color>
+    <color name="dot_light_screen4">#ffffff</color>
+    <color name="transparent_black_boq">#505050</color>
+    <array name="array_dot_active">
+        <item>@color/dot_light_screen1</item>
+        <item>@color/dot_light_screen2</item>
+        <item>@color/dot_light_screen3</item>
+        <item>@color/dot_light_screen4</item>
+        <item>@color/dot_light_screen4</item>
+    </array>
+
+    <array name="array_dot_inactive">
+        <item>@color/dot_dark_screen1</item>
+        <item>@color/dot_dark_screen2</item>
+        <item>@color/dot_dark_screen3</item>
+        <item>@color/dot_dark_screen4</item>
+        <item>@color/dot_dark_screen4</item>
+    </array>
+    <color name="blue">#FF1784C7</color>
+    <color name="background_transparent">#333333</color>
+    <color name="red_light">#f43e3e</color>
+
+</resources>

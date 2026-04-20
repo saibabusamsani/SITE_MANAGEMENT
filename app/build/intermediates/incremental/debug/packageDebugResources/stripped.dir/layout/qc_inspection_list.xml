@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+
+    <TextView
+        android:id="@+id/work_name_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:maxLines="2"
+        android:gravity="center_horizontal"
+        android:text="@string/stagnation_of_water"
+        android:textColor="@color/white"
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        />
+    <TextView
+        android:id="@+id/win_code_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:gravity="center_horizontal"
+        android:layout_below="@id/work_name_tv"
+        android:text="@string/stagnation_of_water"
+        android:textColor="@color/white"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        />
+    <LinearLayout
+        android:layout_below="@+id/win_code_tv"
+        android:id="@+id/fileNumberLl"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/search_et"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:hint="@string/search"
+        android:layout_below="@+id/fileNumberLl"
+        android:textColorHint="@color/grey_table_header"
+        android:drawableEnd="@drawable/ic_search"
+        android:imeOptions="actionSearch"
+        android:textColor="@color/white"
+        android:inputType="text"
+        android:visibility="gone"
+        android:importantForAutofill="no" />
+
+    <TextView
+        android:layout_alignParentEnd="true"
+        android:visibility="gone"
+        android:id="@+id/etlWorksList"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/blue_button"
+        android:layout_margin="5dp"
+        android:padding="5dp"
+        android:gravity="center_horizontal"
+        android:layout_below="@id/search_et"
+        android:text="@string/show_etl_bills"
+        android:textColor="@color/white"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        />
+
+    <ListView
+        android:id="@android:id/list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_below="@+id/etlWorksList"
+        android:layout_marginTop="5dp"
+        android:divider="@color/white"
+        android:dividerHeight="0.2dp"
+        />
+
+    <TextView
+        android:id="@+id/msg_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="@string/no_data"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="@color/white"
+        android:visibility="gone" />
+
+</RelativeLayout>

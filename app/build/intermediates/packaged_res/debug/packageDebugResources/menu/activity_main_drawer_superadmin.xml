@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_work_stage"
+            android:icon="@drawable/ic_mbook_record"
+            android:title="@string/work_stages" />
+        <item
+            android:id="@+id/nav_admin_sanction"
+            android:icon="@drawable/ic_estimations"
+            android:title="@string/admin_sanction" />
+
+
+        <item
+            android:id="@+id/nav_technical_eve"
+            android:icon="@drawable/ic_boq"
+            android:title="TES" />
+
+        <item
+            android:id="@+id/nav_financial_bid"
+            android:icon="@drawable/ic_boq"
+            android:title="@string/finance_bidding" />
+
+        <item
+            android:id="@+id/nav_nomination"
+            android:icon="@drawable/ic_boq"
+            android:title="@string/nomination" />
+
+        <item
+            android:id="@+id/nav_procurements"
+            android:icon="@drawable/ic_boq"
+            android:title="@string/procurements" />
+
+        <item
+            android:id="@+id/nav_loa"
+            android:icon="@drawable/ic_boq"
+            android:title="@string/loa" />
+
+        <item
+            android:id="@+id/nav_visualisation"
+            android:icon="@drawable/ic_visualize"
+            android:title="@string/visualisation" />
+
+        <!--<item
+            android:id="@+id/nav_change_pwd"
+            android:icon="@drawable/ic_profile_pic"
+            android:title="@string/change_password" />-->
+
+        <item
+            android:id="@+id/nav_check_update"
+            android:icon="@drawable/ic_profile_pic"
+            android:title="@string/check_update" />
+
+
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/ic_logout"
+            android:title="@string/logout" />
+
+    </group>
+    <group
+        android:id="@+id/menu_two"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_footer_item"
+            android:title="© 2017 LeadWinner corp. All rights reserved"
+            />
+
+
+    </group>
+
+
+
+</menu>

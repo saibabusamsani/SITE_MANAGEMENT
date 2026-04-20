@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!--<item
+        android:id="@+id/mbook_count"
+        app:showAsAction="always"
+        android:icon="@drawable/menu_mbook_count"
+        android:orderInCategory="100"
+        android:title="@string/mbook_records" />
+
+    <item
+        android:id="@+id/estimations_count"
+        app:showAsAction="always"
+        android:icon="@drawable/menu_estimations_count"
+        android:orderInCategory="100"
+        android:title="@string/estimations" />
+
+    <item
+        android:id="@+id/detailed_estimations_count"
+        app:showAsAction="always"
+        android:icon="@drawable/menu_detailed_estimations_count"
+        android:orderInCategory="100"
+        android:title="@string/detailed_estimations" />-->
+
+    <!--<item
+        android:id="@+id/filter"
+        app:showAsAction="always"
+        android:icon="@drawable/ic_filter"
+        android:orderInCategory="100"
+        android:title="@string/archive_works" />-->
+
+    <item
+        android:id="@+id/archive_works"
+        app:showAsAction="always"
+        android:icon="@drawable/ic_archive"
+        android:orderInCategory="100"
+        android:title="@string/archive_works" />
+    <!--<item
+        android:id="@+id/daily_updates"
+        app:showAsAction="always"
+        android:icon="@drawable/sun"
+        android:orderInCategory="100"
+        android:title="Daily upadtes" />-->
+
+    <!--<item
+        android:id="@+id/speech_recognation"
+        app:showAsAction="always"
+        android:icon="@drawable/ic_watch_list"
+        android:orderInCategory="100"
+        android:title="Speak" />-->
+
+</menu>

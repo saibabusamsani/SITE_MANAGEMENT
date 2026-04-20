@@ -1,0 +1,1480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="array_dot_active">
+        <item>@color/dot_light_screen1</item>
+        <item>@color/dot_light_screen2</item>
+        <item>@color/dot_light_screen3</item>
+        <item>@color/dot_light_screen4</item>
+        <item>@color/dot_light_screen4</item>
+    </array>
+    <array name="array_dot_inactive">
+        <item>@color/dot_dark_screen1</item>
+        <item>@color/dot_dark_screen2</item>
+        <item>@color/dot_dark_screen3</item>
+        <item>@color/dot_dark_screen4</item>
+        <item>@color/dot_dark_screen4</item>
+    </array>
+    <array name="navIcons">
+        <item>@drawable/ic_profile_pic</item>
+        <item>@drawable/ic_sync</item>
+        <item>@drawable/ic_mbook_record</item>
+        <item>@drawable/ic_pending_records</item>
+        <item>@drawable/ic_mbook_record</item>
+        <item>@drawable/ic_detail_estimates</item>
+        <item>@drawable/ic_estimations</item>
+        <item>@drawable/ic_detail_estimates</item>
+        <item>@drawable/ic_estimations</item>
+        <item>@drawable/ic_mbook_record</item>
+        <item>@drawable/ic_boq</item>
+        <item>@drawable/ic_visualize</item>
+        <item>@drawable/ic_boq</item>
+        <item>@drawable/ic_notification</item>
+        <item>@drawable/ic_sms</item>
+        <item>@drawable/ic_drafts</item>
+        <item>@drawable/ic_outbox</item>
+        <item>@drawable/ic_sent_items</item>
+        <item>@drawable/ic_sync</item>
+        <item>@drawable/ic_profile_pic</item>
+        <item>@drawable/ic_logout</item>
+    </array>
+    <string-array name="navList">
+        <item>@string/my_profile</item>
+        <item>@string/change_deignation</item>
+        <item>@string/check_measure</item>
+        <item>Pending Records</item>
+        <item>@string/mbook_history</item>
+        <item>Inception</item>
+        <item>@string/estimations</item>
+        <item>@string/detailed_estimations_label</item>
+        <item>@string/admin_sanction</item>
+        <item>@string/technical_sanction</item>
+        <item>@string/procurements</item>
+        <item>Visualization</item>
+        <item>New BOQs</item>
+        <item>Alerts</item>
+        <item>Messages</item>
+        <item>Drafts</item>
+        <item>Outbox</item>
+        <item>Sent Records</item>
+        <item>Sync</item>
+        <item>Change Password</item>
+        <item>Logout</item>
+    </string-array>
+    <string-array name="qc_inspection_test_types">
+        <item>LAB</item>
+        <item>FIELD</item>
+    </string-array>
+    <string-array name="uom_types">
+        <item>@string/cum</item>
+        <item>@string/each</item>
+        <item>@string/meter</item>
+        <item>@string/kgs</item>
+        <item>@string/dozen</item>
+        <item>@string/gram</item>
+        <item>@string/sqm</item>
+        <item>@string/rmt</item>
+        <item>@string/box</item>
+        <item>@string/hp_hour</item>
+        <item>@string/job</item>
+        <item>@string/ltr</item>
+        <item>@string/hour</item>
+        <item>@string/day</item>
+        <item>@string/trips</item>
+        <item>@string/mt</item>
+        <item>@string/sft</item>
+        <item>@string/month</item>
+        <item>@string/number</item>
+        <item>@string/rft</item>
+        <item>@string/kms</item>
+        <item>@string/plant_per_meter</item>
+        <item>@string/each_per_day</item>
+        <item>@string/points</item>
+        <item>@string/quintal</item>
+        <item>@string/set</item>
+        <item>@string/hectare</item>
+        <item>@string/acre</item>
+    </string-array>
+    <string-array name="work_initiation_status_u">
+        <item>@string/select_u</item>
+        <item>@string/started_u</item>
+        <item>@string/not_started_u</item>
+    </string-array>
+    <string-array name="work_status">
+        <item>@string/completed</item>
+        <item>@string/in_progress</item>
+        <item>@string/on_hold</item>
+        <item>@string/to_be_started</item>
+        <item>@string/initialized</item>
+    </string-array>
+    <string-array name="work_status_new">
+        <item>@string/completed_new</item>
+        <item>@string/in_progress_new</item>
+        <item>@string/on_hold_new</item>
+        <item>@string/to_be_started_new</item>
+        <item>@string/initialized_new</item>
+    </string-array>
+    <string-array name="work_wise_menu">
+        <item>@string/mbook</item>
+        <item>@string/mbook_history</item>
+        <item>@string/check_measure</item>
+        <item>@string/test_check</item>
+        <item>@string/milestones</item>
+        <item>@string/work_stages</item>
+        <item>@string/qc_inspection</item>
+        <item>@string/new_boqs</item>
+        <item>@string/documents</item>
+        
+        
+        <item>@string/dpr</item>
+        <item>@string/social_audit</item>
+        <item>@string/contract_mb</item>
+        <item>@string/work_slip</item>
+        <item>@string/bills</item>
+        <item>@string/billsTaxes</item>
+        <item>@string/eoat</item>
+        <item>@string/hindrances</item>
+        <item>@string/retendering</item>
+
+
+    </string-array>
+    <color name="background">#000000</color>
+    <color name="background_transparent">#333333</color>
+    <color name="black">#000000</color>
+    <color name="blue">#FF1784C7</color>
+    <color name="blue_button">#3AA4E2</color>
+    <color name="button_stroke">#c3c3c3</color>
+    <color name="calculator_background">#bfbfbf</color>
+    <color name="calculator_color">#d9dfe4</color>
+    <color name="calculator_screen">#d1e3e7</color>
+    <color name="colorAccent">#75B0D3</color>
+    <color name="colorAccent1">#002372</color>
+    <color name="colorDangerButton">#FF5252</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorPrimary_toast">#3F51B5</color>
+    <color name="dot_dark_screen1">#9e9a9b</color>
+    <color name="dot_dark_screen2">#9e9a9b</color>
+    <color name="dot_dark_screen3">#9e9a9b</color>
+    <color name="dot_dark_screen4">#9e9a9b</color>
+    <color name="dot_light_screen1">#ffffff</color>
+    <color name="dot_light_screen2">#ffffff</color>
+    <color name="dot_light_screen3">#ffffff</color>
+    <color name="dot_light_screen4">#ffffff</color>
+    <color name="edittext_pressed">#72b9f1</color>
+    <color name="green_button">#3AE272</color>
+    <color name="green_camera_pic_count">#66FF99</color>
+    <color name="green_dark">#31B75E</color>
+    <color name="green_light_background">#BBF0A2</color>
+    <color name="grey">#D3D3D3</color>
+    <color name="grey_action_bar">#05124d</color>
+    <color name="grey_background">#838383</color>
+    <color name="grey_sidemenu_header">#F3F3F3</color>
+    <color name="grey_table_header">#cccccc</color>
+    <color name="grey_table_header2">#A6A6A6</color>
+    <color name="icons">#FFFFFF</color>
+    <color name="land_possession">#004080</color>
+    <color name="land_registration">#f701fa</color>
+    <color name="light_white">#908d8e</color>
+    <color name="orange">#da542e</color>
+    <color name="orange_button">#FF7E34</color>
+    <color name="orange_light_background">#FFF4E5</color>
+    <color name="primary_text">#212121</color>
+    <color name="red">#C70000</color>
+    <color name="red_light">#f43e3e</color>
+    <color name="transparent_black">#333333</color>
+    <color name="transparent_black_boq">#505050</color>
+    <color name="white">#ffffffff</color>
+    <color name="white_milky">#f9f6e0</color>
+    <color name="yellow">#FFA20E</color>
+    <color name="yellow_button">#FFFF00</color>
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="desc_padding">40dp</dimen>
+    <dimen name="img_width_height">300dp</dimen>
+    <dimen name="iv_logo">124dp</dimen>
+    <dimen name="large">22sp</dimen>
+    <dimen name="medium">18sp</dimen>
+    <dimen name="slide_desc">20dp</dimen>
+    <dimen name="slide_title">30dp</dimen>
+    <dimen name="small">14sp</dimen>
+    <string name="AmountPendingAtPAO">Amount Pending At PAO(F)</string>
+    <string name="Approved_Quantity">Approved Quantity</string>
+    <string name="Area_Details">Area Details</string>
+    <string name="BOQ_Number">BOQ Number</string>
+    <string name="Bill_View">Bill View</string>
+    <string name="CNew">Enter New Folder Name</string>
+    <string name="Contractor_bill_form_upload_file">Contractor Bill Form Upload File</string>
+    <string name="Expenditure_booked_Current_spill">Expenditure Booked in the Current Financial Year(C)</string>
+    <string name="Expenditure_booked_Previous_spill">Expenditure Booked upto Previous Financial Year(B)</string>
+    <string name="Final">Final</string>
+    <string name="Int">Internal</string>
+    <string name="New">New Folder</string>
+    <string name="Number">Number</string>
+    <string name="Preface_Details">Preface Details</string>
+    <string name="QC_inspections_file_upload">QC Inspections File Upload</string>
+    <string name="Recommended_Mode_Of_Execution">Recommended Mode Of Execution</string>
+    <string name="Reference">Reference</string>
+    <string name="Scope_of_Work">Scope of Work </string>
+    <string name="TotalExpenditure">Total Expenditure(D)=(B)+(C)</string>
+    <string name="UOM">UOM</string>
+    <string name="WO_generate_successfully">WorkOrder generated successfully</string>
+    <string name="_15_jul_2017_05_56_00_pm">15 Jul 2017, 05:56:00 PM</string>
+    <string name="aadhar_no">Aadhar Number</string>
+    <string name="accept_terms_and_conditions">Please accept Terms and conditions</string>
+    <string name="acre">Acre</string>
+    <string name="action_items_inspected">Items inspected</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_specific_defects">Specific defects</string>
+    <string name="action_tobe_taken">Action to be taken</string>
+    <string name="active">Active</string>
+    <string name="activity_home_desc">You have successfully logged in with fingerprint authentication</string>
+    <string name="activity_home_note">Close and re-open the app to see the fingerprint auth screen again</string>
+    <string name="activity_logs">Activity logs</string>
+    <string name="actualWorkCompletionDate">Actual Work Completion Date</string>
+    <string name="actual_value_received">Actual Value Received</string>
+    <string name="add_boq">Add BOQ</string>
+    <string name="add_comments">Add Comments</string>
+    <string name="add_next_emp">There is no Next Desingation to Send, please add next designation from master data.</string>
+    <string name="addition">Addition</string>
+    <string name="addition1">+</string>
+    <string name="address">Address</string>
+    <string name="adminSanctionLabel">adminSanctionLabel</string>
+    <string name="admin_sanction">Admin Sanction</string>
+    <string name="admin_sanction_amount">Admin Sanction Amount</string>
+    <string name="admin_sanction_amt">Admin Sanction Amount</string>
+    <string name="admin_sanction_by">Admin Sanction By</string>
+    <string name="admin_sanction_date">Admin Sanction Date</string>
+    <string name="admin_sanction_no">Admin Sanction No</string>
+    <string name="admin_sanction_number">Admin Sanction Number</string>
+    <string name="admin_sanction_type">INTERNAL_WORK_APPROVAL</string>
+    <string name="administration_sanction">Admin Sanction</string>
+    <string name="advertisement_charges">Advertisement Charges</string>
+    <string name="ae">AE</string>
+    <string name="again_select_recommended_mode">Please select again mode of Execution</string>
+    <string name="aggregate_percentage">Aggregate Percentage</string>
+    <string name="aggregate_percentage_completion_of_all_works">Aggregate % Completion of All Works</string>
+    <string name="aggrement_date">Aggrement Date</string>
+    <string name="agreement_amount">Agreement Amount</string>
+    <string name="agreement_amount_bill_generated">Financial Progress Percentage</string>
+    <string name="agreement_date">Agreement Date</string>
+    <string name="agreement_details">Agreement Details</string>
+    <string name="agreement_number">Agreement Number</string>
+    <string name="alert">Alert</string>
+    <string name="alerts">Alerts</string>
+    <string name="alias_name_req">Please enter BOQ alias name</string>
+    <string name="all">Check All</string>
+    <string name="allocate_qty">Allocated Quantity</string>
+    <string name="allocated_amt">Allocated Amount</string>
+    <string name="allocated_qty_for_this_bill">Allocated Qty for this bill</string>
+    <string name="amount">Amount</string>
+    <string name="amount_wise">Amount wise</string>
+    <string name="amt_of_non_sor">Gross Amount Up To Date Of NON SOR</string>
+    <string name="analytics">Analytics</string>
+    <string name="analyticsTitle">Approved V/s Pending Count</string>
+    <string name="app_is_update">Your app is up to date</string>
+    <string name="app_name">UPSIDA</string>
+    <string name="applied_extension_period_ends_on">Applied extension period ends on</string>
+    <string name="applied_period_of_extension">Applied period of Extension</string>
+    <string name="apply_filter">Apply Filter</string>
+    <string name="apply_fliter">Apply Filter</string>
+    <string name="approval_history">Approval History</string>
+    <string name="approval_logs">Approval Logs</string>
+    <string name="approvals_icon">Approvals Icon</string>
+    <string name="approve">Approve</string>
+    <string name="approved_amount">Approved Amount</string>
+    <string name="approved_excess_qty">Approved Excess Quantity</string>
+    <string name="approved_quantity">Approved Quantity</string>
+    <string name="approved_values">Approved Values</string>
+    <string name="approximate_quantity">Approximate Executed quantity</string>
+    <string name="archive_works">Archive Works</string>
+    <string name="areas_lbl">Areas : </string>
+    <string name="asd">ASD</string>
+    <string name="asdAmount">ASD Amount</string>
+    <string name="asn_tsn_sanction">Admin Sanction and Technical Sanction</string>
+    <string name="assembly">Assembly Constituency</string>
+    <string name="auth_account_locked">Account disabled</string>
+    <string name="auth_no_works">No works assigned</string>
+    <string name="auth_open_session">User already logged in</string>
+    <string name="auth_unauthorised">Invalid User Name or Password</string>
+    <string name="auth_user_deleted">User deleted</string>
+    <string name="auth_user_licence">Access Denied Contact Support.</string>
+    <string name="auth_user_transferred">User Transferred</string>
+    <string name="authority_admin_sanction">Authority admin sanction</string>
+    <string name="authority_name">Authority Name</string>
+    <string name="auto_save_title">Select timer for Auto Save</string>
+    <string name="auto_time">Please check your clock and adjust to network time</string>
+    <string name="auto_time_header">Set Autotime</string>
+    <string name="autosave_popup">Please Enter complete info</string>
+    <string name="bal">Balance</string>
+    <string name="balance_amount">Balance Amount</string>
+    <string name="balu_mahendra">Balu Mahendra</string>
+    <string name="bank_guarantee_amount">Bank Guarantee Amount</string>
+    <string name="bill_adj">Bill Adjustment Amount</string>
+    <string name="bill_adjTot">Price Adjustment Amount + Gross Amount</string>
+    <string name="bill_amount">Bill Amount</string>
+    <string name="bill_created_at">Bill Created on</string>
+    <string name="bill_date">Bill Date</string>
+    <string name="bill_details">Bill Details</string>
+    <string name="bill_generated">Bills Generated</string>
+    <string name="bill_generated_alert">Final bill is generated for this work</string>
+    <string name="bill_generated_amount">Bill Generated Amount</string>
+    <string name="bill_generated_qty">Bill Generated Quantity</string>
+    <string name="bill_inclusive_tax">Bill Amount Inclusive of Tax</string>
+    <string name="bill_no">Bill Number</string>
+    <string name="bill_number">Bill Number</string>
+    <string name="bill_number_physical">Bill Number(Physical)</string>
+    <string name="bill_of_qua_req">Please enter BOQ</string>
+    <string name="bill_paid">Bill Paid</string>
+    <string name="bill_type">Bill Type</string>
+    <string name="bills">Bills</string>
+    <string name="billsTaxes">BillTaxes</string>
+    <string name="boq"><u>Bill of Quantity</u></string>
+    <string name="boq_description">BOQ Description</string>
+    <string name="boq_details">BOQ Details</string>
+    <string name="boq_item_number">BOQ Item Number</string>
+    <string name="boq_lbl">Bill of Quantity</string>
+    <string name="boq_progress">BOQ Progress</string>
+    <string name="boq_req">Please select bill of quantity</string>
+    <string name="boq_status">BOQ status</string>
+    <string name="boqid">BOQId</string>
+    <string name="box">Box</string>
+    <string name="breadth">Breadth</string>
+    <string name="breadth_b">B - Breadth</string>
+    <string name="breadth_req">Please enter breadth</string>
+    <string name="breadth_width">Breadth/Width</string>
+    <string name="budget_head">Budget Head</string>
+    <string name="c_x_l_x_b_x_h">C x L x B x H</string>
+    <string name="calculate">Calculate</string>
+    <string name="camera">Camera</string>
+    <string name="camera_status">KEY_DOWNLOAD_STATUS</string>
+    <string name="cancel">Cancel</string>
+    <string name="cancel_Image">Cancel Image retake the Image</string>
+    <string name="cancellation_reason">Cancellation Reason</string>
+    <string name="cannot_proceed">Cannot proceed with empty calculation</string>
+    <string name="capture">Capture</string>
+    <string name="category">Category</string>
+    <string name="category_and_stage_wise_list">Category and stage wise list</string>
+    <string name="category_name">Category Name</string>
+    <string name="category_wise_list">Category wise</string>
+    <string name="certificates">1. Certified that the work has been completed as per scheduled specification and as per direction of EIC.</string>
+    <string name="certificates1">2. Certified that the materials are supplied by the contractor/agency in good condition to the site at his own cost.</string>
+    <string name="certificates_title">Certificates :</string>
+    <string name="cfms_date">CFMS Date</string>
+    <string name="cfms_token">CFMS Token</string>
+    <string name="chainage">Chainage</string>
+    <string name="change_autosave_timer">Change Auto save time</string>
+    <string name="change_deignation"><u>Change designation</u></string>
+    <string name="change_ip">Change IP</string>
+    <string name="change_password"><u>Change Password</u></string>
+    <string name="check_measure">Check Measure</string>
+    <string name="check_measured">Check Measured</string>
+    <string name="check_update">Check update</string>
+    <string name="checked">Checked</string>
+    <string name="checked_percentage">Verified Percentage</string>
+    <string name="checklist">Checklist</string>
+    <string name="checklist_not_avaliable">QC Inspenction chekclist is not available for this work</string>
+    <string name="choose_hierarchy">Choose Hierarchy Level</string>
+    <string name="clear">AC</string>
+    <string name="clear_">Clear</string>
+    <string name="clear_filter">Clear Filter</string>
+    <string name="cleared_amount">Cleared Amount</string>
+    <string name="click_here"><u>Click here to view</u></string>
+    <string name="click_here_to_current_version"><u>Click here to current version</u></string>
+    <string name="close">Close</string>
+    <string name="close_bracket">)</string>
+    <string name="close_bt"><u>Close ❌</u></string>
+    <string name="close_mark">X</string>
+    <string name="code">Code</string>
+    <string name="coefficient">Coefficient</string>
+    <string name="coefficient_req">Please enter coefficient</string>
+    <string name="colon">:</string>
+    <string name="comment_status">isHasStatus</string>
+    <string name="comments">Comments</string>
+    <string name="comments_with_star">Comments *</string>
+    <string name="compare">Compare</string>
+    <string name="compare_with">Compare with</string>
+    <string name="completed">Completed</string>
+    <string name="completed_new">COMPLETED</string>
+    <string name="confirm">Confirm</string>
+    <string name="confirm_logout">Do you want to Logout?</string>
+    <string name="confirm_pw">Confirm Password</string>
+    <string name="confirmation_message">Do you want to submit data?</string>
+    <string name="confirmation_message_approve">Do you want to approve this record?</string>
+    <string name="confirmation_message_for_drafts">Do you want to save in Drafts?</string>
+    <string name="confirmation_message_submit">Do you want to submit this record?</string>
+    <string name="consolidation">Consolidation</string>
+    <string name="contact_no">Contact Number</string>
+    <string name="contact_support">Some problem Occurred please contact to Support Team </string>
+    <string name="contract_mb">Contractor MB Recordings</string>
+    <string name="contract_period">Contract Period</string>
+    <string name="contract_period_days">Contract Period(Days)</string>
+    <string name="contractor">Contractor</string>
+    <string name="contractor_applied_date">Requested days by Contractor</string>
+    <string name="contractor_code">Contractor Code</string>
+    <string name="contractor_details">Contractor Details</string>
+    <string name="contractor_files">Contractor Bill Form Upload File</string>
+    <string name="contractor_history">Contractor History</string>
+    <string name="contractor_info">Contractor Info</string>
+    <string name="contractor_mobile_number">Contractor Mobile No</string>
+    <string name="contractor_name">Name Of Agency</string>
+    <string name="contractor_name1">Contractor Name</string>
+    <string name="contractor_name_mob_no"><![CDATA[Contractor Name & Mob No]]></string>
+    <string name="contractor_observation">Contractor Observation</string>
+    <string name="contractor_representative">Contractor/ Representative</string>
+    <string name="contractor_sign">Contractor signature required</string>
+    <string name="contractor_signature_req">Please take contractor signature</string>
+    <string name="contractor_work_history">Contractor Work History</string>
+    <string name="contractual_Percentage">Contractual Percentage On Scheduled Items Only</string>
+    <string name="copy">Copy</string>
+    <string name="copyright">\u00a9 LEADWINNER CORP %s</string>
+    <string name="corpusFund">Corpus Fund</string>
+    <string name="cos_sign">cos</string>
+    <string name="count">Count</string>
+    <string name="count_c">C - Count</string>
+    <string name="count_req">Please enter count</string>
+    <string name="create">Create</string>
+    <string name="createFilename">Create File Name</string>
+    <string name="create_folder">Create Folder</string>
+    <string name="create_inception">Create inception</string>
+    <string name="create_mbook_hierarchy">Please create MBOOK hierarchy in web</string>
+    <string name="create_workorder">CREATE WORKORDER</string>
+    <string name="created_at">Created At</string>
+    <string name="created_by">Created By</string>
+    <string name="creation_date">Creation Date</string>
+    <string name="csor">Common Schedule of Rate(CSoR)</string>
+    <string name="cum">Cum</string>
+    <string name="cumulative_deductions"><![CDATA[Cumulative Taxes & Deductions]]></string>
+    <string name="currentStatus">Status</string>
+    <string name="currentStatus_pending">Current Status</string>
+    <string name="current_bill_amount_exclusive_of_tax">Current Bill Amount Exclusive of Tax</string>
+    <string name="current_bill_amount_inclusive_of_tax">Current Bill Amount Inclusive of Tax</string>
+    <string name="current_bill_gross_amount">Gross Amount Current Bill \n(Gross Amount Up To Date - Gross Amount Till Previous)</string>
+    <string name="current_status">Current Status</string>
+    <string name="current_values">Current Values</string>
+    <string name="dat_of_clearance">Date of Clearance</string>
+    <string name="date">Date</string>
+    <string name="date_and_time">Date and Time</string>
+    <string name="date_inspection">Date of Inspection</string>
+    <string name="date_inspection_for_view">Date of Inspection : </string>
+    <string name="date_of_measurement">Date Of Measurement:</string>
+    <string name="date_of_occurance">Date of Occurence</string>
+    <string name="date_time">Date &amp; Time</string>
+    <string name="date_validation">Please select proper date.</string>
+    <string name="day">Day</string>
+    <string name="day_of_today">toDayDate</string>
+    <string name="days">days</string>
+    <string name="dd_number">Transaction / DD No</string>
+    <string name="de">DE</string>
+    <string name="deDetailsTitle">Upload DE File View</string>
+    <string name="deDocUploadLabel">Upload DE File Document :</string>
+    <string name="de_Preface_Details">DetailEstimation Preface Details</string>
+    <string name="deduction"><u>Deductions</u></string>
+    <string name="deduction_worning">Deduction must be less than measured quantity</string>
+    <string name="default_notification_channel_id" translatable="false">fcm_default_channel</string>
+    <string name="default_web_client_id" translatable="false">777026292229-70aipsj4hohognlie7k0a8ds5p8fdoou.apps.googleusercontent.com</string>
+    <string name="defect_liability_period">Defect Liability Period (Months)</string>
+    <string name="delay_reason">Delay Reasons</string>
+    <string name="delay_reason_name">Delay Reason Name : </string>
+    <string name="delay_reasonl">Delay Reason :</string>
+    <string name="delayedDays_lbl">Delayed Days</string>
+    <string name="delayed_by_days">Delayed by days</string>
+    <string name="delete_alert">Are you sure you want to delete?</string>
+    <string name="delete_boq">Delete</string>
+    <string name="delete_image"/>
+    <string name="department">Department</string>
+    <string name="depth">Depth</string>
+    <string name="depth_req">Please enter depth</string>
+    <string name="desc_fingerprint">Please place your fingertip on the scanner to verify your identity</string>
+    <string name="description">Description</string>
+    <string name="description_req">Please enter description</string>
+    <string name="designation">Designation:</string>
+    <string name="detail_estimation_toolbar">Detailed Estimation</string>
+    <string name="detailedEstimate">Detailed Estimation</string>
+    <string name="detailedEstimate2">Detail Estimate</string>
+    <string name="detailed_estimate_info">Detailed Estimate Info</string>
+    <string name="detailed_estimate_no">Detailed Estimate No</string>
+    <string name="detailed_estimate_status">Detailed Estimate Status</string>
+    <string name="detailed_estimation_asn">Detailed Estimation</string>
+    <string name="detailed_estimations">Detailed Est</string>
+    <string name="detailed_estimations_label">Detailed Estimations</string>
+    <string name="details"><u>Click here for Hindrance info</u></string>
+    <string name="deviation_Excess_alert">Deviation Excess alert</string>
+    <string name="deviations">Deviations</string>
+    <string name="deviations_deduction">Deduction</string>
+    <string name="deviations_id">devaition_id</string>
+    <string name="diameter">Diameter</string>
+    <string name="diameter_req">Diameter Required</string>
+    <string name="digital_measurement">♦ Digital measurements</string>
+    <string name="digits_for_asn_tsn_number">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789/-_.</string>
+    <string name="directories">Folders</string>
+    <string name="disableDeathOnFileUriExposure">disableDeathOnFileUriExposure</string>
+    <string name="discard_draft">Are you sure you want to discard draft?</string>
+    <string name="district_lbl">District : </string>
+    <string name="division">Division/Ward</string>
+    <string name="division1">/</string>
+    <string name="division_name">Division \n Name</string>
+    <string name="division_ulb">Division / ULB</string>
+    <string name="document">Document</string>
+    <string name="document_open">Click here for Document</string>
+    <string name="documents">Documents</string>
+    <string name="don_t_show_again"><u>Don\'t show again</u></string>
+    <string name="done">Done</string>
+    <string name="dont_show_popup">Don\'t show this message again</string>
+    <string name="dot">.</string>
+    <string name="download"><u>Download</u></string>
+    <string name="download_pdf"><u>Download Proceedings</u></string>
+    <string name="dozen">Dozen</string>
+    <string name="dpr">Field Report</string>
+    <string name="dpr_update_fail">Could not update Field Report</string>
+    <string name="draft">Draft</string>
+    <string name="drafts">Drafts</string>
+    <string name="drawing">Drawing</string>
+    <string name="drawing_file">Drawing File</string>
+    <string name="drawing_file_name">Drawing file name</string>
+    <string name="drawing_info">Drawing info</string>
+    <string name="each">Each</string>
+    <string name="each_per_day">EachPerDay</string>
+    <string name="ecv">ECV</string>
+    <string name="ecv_analytics">ECV</string>
+    <string name="ecv_full">ECV</string>
+    <string name="ecv_value">ECV Value </string>
+    <string name="edit">Edit</string>
+    <string name="editable">editable</string>
+    <string name="ee">EE</string>
+    <string name="eight_button">8</string>
+    <string name="email">Email</string>
+    <string name="emd">EMD</string>
+    <string name="emd1">EMD1</string>
+    <string name="emd2">EMD2</string>
+    <string name="emd_amount">EMD amount</string>
+    <string name="emd_branch">EMD Branch</string>
+    <string name="emd_date">EMD Date</string>
+    <string name="emd_dd_amount">Transaction / DD Amount</string>
+    <string name="emd_dd_date">Transaction / DD Date</string>
+    <string name="emd_dd_number">EMD DD Number</string>
+    <string name="emd_exemption">EMD Exemption</string>
+    <string name="emd_percentage">EMD Percentage</string>
+    <string name="emergency_works">Emergency Works</string>
+    <string name="employee">Employee:</string>
+    <string name="employee_id">Employee ID</string>
+    <string name="end_date">End Date</string>
+    <string name="end_date_lbl">End Date</string>
+    <string name="end_date_validation">Please select to date</string>
+    <string name="engg_approved_date">Days approved by Engineer</string>
+    <string name="engg_signature_req">Please take engg. signature</string>
+    <string name="engineer_incharge">Engineer Incharge</string>
+    <string name="enginner_sign">Engineer signature required</string>
+    <string name="enter_Scope_of_Work">Enter Scope of Work </string>
+    <string name="enter_approximate_value">Enter approximate value</string>
+    <string name="enter_comments">Enter comments</string>
+    <string name="enter_correct_position">Enter valid position</string>
+    <string name="enter_day">Please enter the days</string>
+    <string name="enter_delay_reason">Enter Delay Reason</string>
+    <string name="enter_description">Enter description...</string>
+    <string name="enter_hindrance">Please enter Hindrance</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="enter_new_pw">Enter New Password</string>
+    <string name="enter_otp">Enter One Time Password (OTP)</string>
+    <string name="enter_physical_status">Enter Physical Status</string>
+    <string name="enter_position">Enter position</string>
+    <string name="enter_rates">Enter Rates</string>
+    <string name="enter_reference">Enter Reference</string>
+    <string name="enter_remarks">Enter remarks</string>
+    <string name="enter_roc">Enter LR number</string>
+    <string name="enter_site_observation">Enter Site Observation</string>
+    <string name="eoat">EOAT</string>
+    <string name="eoatWarning">Please updated recommended Extension Days</string>
+    <string name="eoat_days_invalid">Extension date should be after today\'s date</string>
+    <string name="eoat_full">Extension of Agreed Terms</string>
+    <string name="eoat_updated">Eoat Updated</string>
+    <string name="equal_sign">=</string>
+    <string name="estimate_amount">Estimate Amount</string>
+    <string name="estimate_amount_spill">Estimate Amount(sum of all works ECV) in Rs.(A)</string>
+    <string name="estimate_value">Estimate Value</string>
+    <string name="estimated_amount">Estimated Amount</string>
+    <string name="estimated_conctract_value">Estimated Conctract Value</string>
+    <string name="estimated_cost">Estimated Cost</string>
+    <string name="estimation">Estimation</string>
+    <string name="estimations">Estimations</string>
+    <string name="etlExecutedQuantity">ETL Executed Quantity</string>
+    <string name="etlImageUploaded">ETL Images saved successfully</string>
+    <string name="etl_data">ETL Data</string>
+    <string name="exception">Exception</string>
+    <string name="excessDeviation">Enter Negitive measuremnet less than executed</string>
+    <string name="excess_less_percentage">Excess/Less Percentage</string>
+    <string name="excess_percentage">Excess Percentage</string>
+    <string name="excess_qty">Excess quantity</string>
+    <string name="excess_tender_works">Excess Tender Percentage Works</string>
+    <string name="executed">Executed</string>
+    <string name="executedQuantity">Executed Quantity</string>
+    <string name="executed_amount">Executed Amount</string>
+    <string name="executed_quantity">Executed quantity</string>
+    <string name="expected_date">Expected Date of completion</string>
+    <string name="expenditure">Expenditure</string>
+    <string name="expenditure_percentage">Expenditure Percentage</string>
+    <string name="expire_date">Expire Date</string>
+    <string name="expression_error">Please verify your calculation</string>
+    <string name="expression_error_limit">Value is too long for the system</string>
+    <string name="ext">External</string>
+    <string name="extension_period_ends_on">Extension period ends on</string>
+    <string name="failed">Failed</string>
+    <string name="failure_response">Sorry Some problem Occurred please try again </string>
+    <string name="feedback">Feedback</string>
+    <string name="field_report">Field Report</string>
+    <string name="fileName">File Name</string>
+    <string name="fileNumber">File Number</string>
+    <string name="files">Files</string>
+    <string name="filter">Filter</string>
+    <string name="filter_no_selection">Please select atleast one filter</string>
+    <string name="final_amount">Final Amount</string>
+    <string name="final_estimated_amount">Final Estimated Amount</string>
+    <string name="final_quantity">Final Quantity</string>
+    <string name="final_status">Final status</string>
+    <string name="finance_bidder">Finance Bidder</string>
+    <string name="finance_bidding">Financial Bidding</string>
+    <string name="finance_lbl">Finance</string>
+    <string name="financial_amount">Financial Amount</string>
+    <string name="financial_details">Financial Details</string>
+    <string name="financial_progress">Financial Progress %</string>
+    <string name="financialstatement">FinancialStatement</string>
+    <string name="firebase_database_url" translatable="false">https://gpms-projects.firebaseio.com</string>
+    <string name="five_button">5</string>
+    <string name="flield_report">Field Report</string>
+    <string name="forgot_pw"><u>Forgot password ...?</u></string>
+    <string name="form_warning_alert">All your changes will be lost. Are you sure you want to exit?</string>
+    <string name="forward">Forward</string>
+    <string name="forward_to_tsn"><u>Forward To Technical Sanction</u></string>
+    <string name="four_button">4</string>
+    <string name="from">From</string>
+    <string name="from_date">From date</string>
+    <string name="ftgffjhgjhg">ftgffjhgjhg</string>
+    <string name="functionaries">Functionaries</string>
+    <string name="functionaries1">Functionaries :</string>
+    <string name="functions">Functions</string>
+    <string name="fund">Fund</string>
+    <string name="fund_created_date">Fund Created Date</string>
+    <string name="fund_date">Fund Date</string>
+    <string name="fund_number">Fund Number</string>
+    <string name="fund_recieved">Fund Recieved</string>
+    <string name="fund_recieved_date">Fund Recieved Date</string>
+    <string name="fund_recieved_number">Fund Recieved Number</string>
+    <string name="fund_type">Fund Type</string>
+    <string name="funds_list">Funds List</string>
+    <string name="funds_summary">Funds Summary</string>
+    <string name="gcm_defaultSenderId" translatable="false">777026292229</string>
+    <string name="general_approval_flow">General Approval Flow</string>
+    <string name="generate_loa">Generate LOA</string>
+    <string name="generate_otp">Generate OTP</string>
+    <string name="generated">Generated</string>
+    <string name="goUp">Go Up</string>
+    <string name="go_date">GO.Date</string>
+    <string name="go_number">GO.Number</string>
+    <string name="go_order_amount">GO Order Amount</string>
+    <string name="go_order_date">GO Order Date</string>
+    <string name="go_order_details">GO Order Details</string>
+    <string name="go_order_number">GO Order Number</string>
+    <string name="google_api_key" translatable="false">AIzaSyD5l1vcC9d4mS63goSOdwxW0Mbkrc0wQ7c</string>
+    <string name="google_app_id" translatable="false">1:777026292229:android:c306cd809299a628e06a6c</string>
+    <string name="google_class_room">Google class room</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD5l1vcC9d4mS63goSOdwxW0Mbkrc0wQ7c</string>
+    <string name="google_storage_bucket" translatable="false">gpms-projects.firebasestorage.app</string>
+    <string name="gos_type">ADMIN_SANCTIONS</string>
+    <string name="gpms_help">GPMS Help</string>
+    <string name="gram">Gram</string>
+    <string name="gross_amount">Gross Amount</string>
+    <string name="gst">GST</string>
+    <string name="gst_number_of_company">GST Number of Company</string>
+    <string name="gst_number_of_contractor">GST Number Of Contractor</string>
+    <string name="half_ecv">1/2 ECV in RS</string>
+    <string name="handingOverDate">Handing Over Date</string>
+    <string name="hectare">Hectare</string>
+    <string name="height">Height</string>
+    <string name="height_depth">Depth/Height</string>
+    <string name="height_h">H - Height</string>
+    <string name="height_req">Please enter height</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="help">Help</string>
+    <string name="help_admin_url">file:///android_asset/html/admin_sanction.html</string>
+    <string name="help_detailed_estimation_url">file:///android_asset/html/detail_estimation.html</string>
+    <string name="help_estimation_url">file:///android_asset/html/estimation.html</string>
+    <string name="help_inception_url">file:///android_asset/html/inception.html</string>
+    <string name="help_mbook_recording_url">file:///android_asset/html/mbrecording.html</string>
+    <string name="help_technical_sanction_url">file:///android_asset/html/technical_sanction.html</string>
+    <string name="help_tender_and_procurement_url">file:///android_asset/html/tender_and_procurement.html</string>
+    <string name="help_work_order_url">file:///android_asset/html/work_order.html</string>
+    <string name="hide_history">Hide History</string>
+    <string name="high_valued_works">High Valued Works</string>
+    <string name="hinderance_ref">Hindrance Reference Number</string>
+    <string name="hindrance_register">Hindrance Register</string>
+    <string name="hindrance_rn">Hindrance reference number</string>
+    <string name="hindrances">Hindrance</string>
+    <string name="hindrence_register_list">Hindrance register list</string>
+    <string name="history">History</string>
+    <string name="history_u"><u>History</u></string>
+    <string name="hour">Hour</string>
+    <string name="hp_hour">HpHour</string>
+    <string name="i_accept_the">I accept the <u>terms and conditions</u></string>
+    <string name="id">ID</string>
+    <string name="images">Images</string>
+    <string name="inPrinciple_Work_Approval_View">InPrinciple Work Approval View</string>
+    <string name="in_active">Inactive</string>
+    <string name="in_active_work">This work is retendered</string>
+    <string name="in_progress">In Progress</string>
+    <string name="in_progress_new">IN_PROGRESS</string>
+    <string name="in_rupees">In Rupees</string>
+    <string name="inception">Inception</string>
+    <string name="inception_images">Inception Images</string>
+    <string name="inception_module">INCEPTIONS</string>
+    <string name="inception_picture_toast">At least one picture required for each location</string>
+    <string name="inception_saved_successfully">Inception saved successfully</string>
+    <string name="inception_view">Inception View</string>
+    <string name="info">Info</string>
+    <string name="initial_work_status">Status of Work: %s</string>
+    <string name="initialized">Initialized</string>
+    <string name="initialized_new">INITIALIZED</string>
+    <string name="initiated_by">Initiated by</string>
+    <string name="inprinciple_wa_amount">InPrincipal Work Approval Amount</string>
+    <string name="inprinciple_wa_labl">InPrincipal Work Approval</string>
+    <string name="inprinciple_wa_number">InPrincipal Work Approval Number</string>
+    <string name="inprinciple_work_app_no">InPrincipal WAS number</string>
+    <string name="inspection_name">Inspection Name</string>
+    <string name="inspection_name_for_view">Inspection Name : </string>
+    <string name="inspection_name_req">Please enter inspection name</string>
+    <string name="inspection_number">Inspection Number</string>
+    <string name="inspector_signature_req">Please take inspector signature</string>
+    <string name="insufficient_amount">Sorry, your work cannot be processed due to insufficient funds in your account</string>
+    <string name="ipwa">IPWA</string>
+    <string name="isFromEdit">isFromEdit</string>
+    <string name="is_penality_applicable">Is penalty applicable?</string>
+    <string name="item_rate">Item Rate</string>
+    <string name="iwa">IWA</string>
+    <string name="iwa_amount">IWA Amount</string>
+    <string name="iwa_date">IWA Date</string>
+    <string name="iwa_no">IWA No</string>
+    <string name="je">JE</string>
+    <string name="job">Job</string>
+    <string name="json_breadth">breadth</string>
+    <string name="json_coefficient">coefficient</string>
+    <string name="json_count">count</string>
+    <string name="json_depth">depth</string>
+    <string name="json_description">description</string>
+    <string name="json_diameter">diameter</string>
+    <string name="json_height">height</string>
+    <string name="json_length">length</string>
+    <string name="json_number">number</string>
+    <string name="json_quantity">quantity</string>
+    <string name="kgs">Kgs</string>
+    <string name="kms">Kms</string>
+    <string name="land_scape_mode">Please open this page in landscape mode for better experience</string>
+    <string name="last_modified">Last Submitted &amp; Modified</string>
+    <string name="lbl_enter_otp">Enter OTP</string>
+    <string name="length">Length</string>
+    <string name="length_l">L - Length</string>
+    <string name="length_req">Please enter length</string>
+    <string name="less_tender_works">Less Tender Percentage Works</string>
+    <string name="lessthan_measurement_qty">Deduction should be less than measure quantity</string>
+    <string name="letter_of_acceptance"><u>LETTER OF ACCEPTANCE</u></string>
+    <string name="line_estimate_no">Estimate No</string>
+    <string name="line_estimation_info">Estimation Info</string>
+    <string name="loa">LOA</string>
+    <string name="loa_date">LOA Date</string>
+    <string name="loa_date_comment">LOA Date Comments</string>
+    <string name="loa_details">LOA Details</string>
+    <string name="loa_generate_successfully">LOA generated successfully</string>
+    <string name="loa_view">LOA View</string>
+    <string name="loading">Loading...</string>
+    <string name="loc_address">Address: </string>
+    <string name="locality">Locality</string>
+    <string name="locality_code">Locality code</string>
+    <string name="location">Location</string>
+    <string name="location_access_enable">Please enable your location access.</string>
+    <string name="location_not_enabled">Location not enabled</string>
+    <string name="location_picture">Location &amp; Picture</string>
+    <string name="login">Login</string>
+    <string name="login_preferences">KEY_LOGIN_PREFERENCES</string>
+    <string name="logout">Logout</string>
+    <string name="logout_progress_dialog">Logging Out Please Wait…</string>
+    <string name="logout_warning">Please make sure there is no data in outbox..</string>
+    <string name="logs">Logs</string>
+    <string name="lr_number">LR Number</string>
+    <string name="ltr">Ltr</string>
+    <string name="main_category">Main Category</string>
+    <string name="main_category_lbl">Main Category : </string>
+    <string name="max_photo_limit">Maximum photo limit reached</string>
+    <string name="mbRefNumber">mbRefNumber</string>
+    <string name="mb_date">MB Date</string>
+    <string name="mb_num">MB Number</string>
+    <string name="mb_page_no">MB Page No</string>
+    <string name="mb_records">MBook Recordings</string>
+    <string name="mb_records_analytics">MBook Recordings ( Total - %s )</string>
+    <string name="mb_test_check_selection_toast">Please select the records to be test checked</string>
+    <string name="mbook">MBook</string>
+    <string name="mbook_contractor_history">Contractor Recording</string>
+    <string name="mbook_history">MBook History</string>
+    <string name="mbook_info">Measurement Book Information</string>
+    <string name="mbrecord_type">MBRECORDINGS</string>
+    <string name="measured_quantity">Measured Quantity</string>
+    <string name="measurement_book">Measurement Book</string>
+    <string name="measurement_details"><u>Details</u></string>
+    <string name="measurements">Measurements</string>
+    <string name="menu">Menu</string>
+    <string name="message">Message</string>
+    <string name="messages">Messages</string>
+    <string name="meter">Meter</string>
+    <string name="method_of_execution">Method of Execution</string>
+    <string name="milestone">Milestone</string>
+    <string name="milestone_id">milestoneId</string>
+    <string name="milestone_inspection">Milestone Inspection</string>
+    <string name="milestone_msg">You have already submitted record for this work, Please sync.</string>
+    <string name="milestone_progress">Milestones Progress</string>
+    <string name="milestones">Milestones</string>
+    <string name="minutes_of_mettings_saved_successfully">Minutes Of Meeting  saved successfully</string>
+    <string name="mobile_no">Mobile No</string>
+    <string name="mobile_no_req">Please enter mobile number</string>
+    <string name="mobilizationAdavnce">Mobilization Advance</string>
+    <string name="mobilizationAmountTillPrevious">Mobilization Amount Till Previous</string>
+    <string name="mode_of_execution">Mode of Execution</string>
+    <string name="modeofAllotment">Mode Of Allotment</string>
+    <string name="modified_at">Action Taken At</string>
+    <string name="modified_at_string">Modified At</string>
+    <string name="modified_date">Modified Date</string>
+    <string name="modified_from">Modified From</string>
+    <string name="month">Month</string>
+    <string name="more">More</string>
+    <string name="mt">MT</string>
+    <string name="multiplication">x</string>
+    <string name="my_profile">My Profile</string>
+    <string name="name">Name</string>
+    <string name="name_req">Please enter name</string>
+    <string name="nature_of_hindrance">Nature of hindrance</string>
+    <string name="nature_of_hindrence">Nature of Hindrance</string>
+    <string name="nature_of_work">Nature of Work</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="need_attention">Need Attention</string>
+    <string name="net_Payable_Amount_In_Current_Bill">Net Payable Amount After WithHeld &amp; Releases</string>
+    <string name="new1">New</string>
+    <string name="new_boq">New BOQ</string>
+    <string name="new_boqs">New BOQs</string>
+    <string name="new_folder">New Folder</string>
+    <string name="new_row">New row</string>
+    <string name="next">NEXT</string>
+    <string name="next_approver">Next Approver</string>
+    <string name="next_arrow"><![CDATA[Next>>]]></string>
+    <string name="nine_button">9</string>
+    <string name="nit">NIT</string>
+    <string name="nit_date">NIT Date</string>
+    <string name="nit_number">NIT number</string>
+    <string name="no">No</string>
+    <string name="no_camera">No camera on this device</string>
+    <string name="no_checklist">No checklist available for this work type</string>
+    <string name="no_data">No data available</string>
+    <string name="no_data_found">No data found</string>
+    <string name="no_document_found">No Document Found</string>
+    <string name="no_image">No image available</string>
+    <string name="no_of_bills">No. of Bills</string>
+    <string name="no_of_subdivisions">No of Sub-divisions</string>
+    <string name="no_of_works_in_ward">No. Of works</string>
+    <string name="no_permission_for_mbook">You Don\'t Have Permission For Recording MBook</string>
+    <string name="no_retender_info">There is no retender information available for this work</string>
+    <string name="no_roles">No Roles Assigned to this Employee</string>
+    <string name="no_sign">No Signature</string>
+    <string name="no_status_available">No current milestoneStatus history available</string>
+    <string name="nomination">Nomination</string>
+    <string name="nomination_logs">Nomination Logs</string>
+    <string name="nomination_type">NOMINATION</string>
+    <string name="non_editable">non editable</string>
+    <string name="none">None</string>
+    <string name="not_achieved_milestone">Not achieved \n milestone</string>
+    <string name="not_applicable">Not Applicable</string>
+    <string name="not_completed">Not Completed</string>
+    <string name="not_generated">Not Generated</string>
+    <string name="not_relavent">Non-Relevant</string>
+    <string name="not_started">Not Started</string>
+    <string name="not_started_u">Not Started</string>
+    <string name="note">(Fingerprint sign in makes your app login much faster. Your device should have at least one fingerprint registered in device settings)</string>
+    <string name="note_file">Note File</string>
+    <string name="null_data">-</string>
+    <string name="num_header">Number</string>
+    <string name="number">No</string>
+    <string name="number_n">N - Number</string>
+    <string name="number_req">Please enter number</string>
+    <string name="observations">Observations</string>
+    <string name="ok">OK</string>
+    <string name="on_asn">On Admin Sanction</string>
+    <string name="on_ecv">On ECV</string>
+    <string name="on_hold">On Hold</string>
+    <string name="on_hold_new">ON_HOLD</string>
+    <string name="on_tsn">on Technical Sanction</string>
+    <string name="one_button">1</string>
+    <string name="open_bracket">(</string>
+    <string name="open_file_fail_toast">Could not open this file</string>
+    <string name="open_pdf">Open Pdf</string>
+    <string name="other_info">Other Info</string>
+    <string name="otp_not_receiced">Didn\'t Recevie the OTP?</string>
+    <string name="otp_verified">OTP Verified</string>
+    <string name="outbox">Outbox</string>
+    <string name="outstanding">Outstanding Amount</string>
+    <string name="outstanding_amount">Outstanding Amount</string>
+    <string name="overallCheckedPercantage">Overall Verified Percentage  : </string>
+    <string name="overlapping_period">Overlapping period(If any)</string>
+    <string name="paid">Paid</string>
+    <string name="paid_amount">Paid Amount</string>
+    <string name="pan_no">Pan Number</string>
+    <string name="parent_work">Parent Work</string>
+    <string name="parliamentry">Parliamentary Constituency</string>
+    <string name="part_rate">Part Rate</string>
+    <string name="password">Password</string>
+    <string name="password_strngth">Password Strength</string>
+    <string name="password_text">Please enter a new password should be minimum length of 8 characters which includes atleast one uppercase alphabet and one special character.</string>
+    <string name="paste">Paste</string>
+    <string name="payable_amount">Payable Amount</string>
+    <string name="paymentType">Payment Type</string>
+    <string name="pdf_file">Convert PDF</string>
+    <string name="penality">Penalty Amount</string>
+    <string name="pending">Pending</string>
+    <string name="pending_for">Pending For</string>
+    <string name="pending_from">Pending From</string>
+    <string name="pending_records">Pending Records</string>
+    <string name="per">Per</string>
+    <string name="percent">%</string>
+    <string name="percentage_completed">Percentage Completed</string>
+    <string name="performance_guarantee_amount">Performance Guarantee Amount</string>
+    <string name="period">Period</string>
+    <string name="period_of_extension">Period of Extension</string>
+    <string name="period_of_measurement">Period of Measurement</string>
+    <string name="period_of_work">Period Of Work :</string>
+    <string name="permission_denied">You don\'t have permission to view this feature.</string>
+    <string name="permission_denied_asn">You don\'t have permissions.</string>
+    <string name="permissions">Permissions</string>
+    <string name="permissions_req">Please enable all the required permissions to proceed further.</string>
+    <string name="phy_mb_ref_no">Phy. MB Ref No</string>
+    <string name="physical_progress">Physical Progress %</string>
+    <string name="physical_progress_percentage">Physical Progress Percentage</string>
+    <string name="physical_stage">Physical Stage</string>
+    <string name="physical_status">Physical Status</string>
+    <string name="pi">π</string>
+    <string name="picture_alert">Do you want to take more pictures ?</string>
+    <string name="plant_per_meter">PlantsPerMeter</string>
+    <string name="please_Wait">Please Wait</string>
+    <string name="please_comments">Please Enter Comments</string>
+    <string name="please_physical_status">Please Enter Physical Status</string>
+    <string name="please_select_contractor">Please select atleast one contractor</string>
+    <string name="please_select_status">Please select any status</string>
+    <string name="please_update">Please update your application to latest version</string>
+    <string name="please_wait_dialog">Please Wait...</string>
+    <string name="plinth_area">Plinth Area</string>
+    <string name="points">Pts</string>
+    <string name="prc_code_project_name"><![CDATA[PRC Code & Project Name]]></string>
+    <string name="preamble_agenda_details"><![CDATA[Preamble & Agenda Details]]></string>
+    <string name="preamble_saved_successfully">Preamble Record saved successfully</string>
+    <string name="precentage_wise_work">Percentage wise work progress</string>
+    <string name="predictable_heading">Predictable Data</string>
+    <string name="predicted_date">System Predicted Date of completion</string>
+    <string name="pref_inbox_last_sync_time">PREF_INBOX_LAST_SYNC_TIME</string>
+    <string name="pref_login_details">PREF_LOGIN_DETAILS</string>
+    <string name="pref_master_last_sync_time">PREF_MASTER_LAST_SYNC_TIME</string>
+    <string name="preface_Details">Preface Details</string>
+    <string name="preliminaryAmount_txt">Preliminary Esti.Amount </string>
+    <string name="preliminaryDoc_txt">Preliminary Esti.Document </string>
+    <string name="preliminary_Details">Preliminary Estimate</string>
+    <string name="previous">&lt;&lt;Previous</string>
+    <string name="previousApprovedAmount">Previous Approved Amount</string>
+    <string name="previous_approved_amount">Previous Approved Amount</string>
+    <string name="previous_bill_amount">Gross Amount Till Previous</string>
+    <string name="previous_comments">Previous comments</string>
+    <string name="previous_images">Previous Images</string>
+    <string name="previous_total_bill_approved_amount">Total Bills Approved Amount</string>
+    <string name="previous_value_changes">Value change</string>
+    <string name="price_adj">Price Adjustment Amount</string>
+    <string name="proceed">Proceed >></string>
+    <string name="proceed_withut_sync">Skip Sync</string>
+    <string name="procurement">Procurement</string>
+    <string name="procurement_created">Procurement created at</string>
+    <string name="procurement_status">Procurement Status</string>
+    <string name="procurements">Procurements</string>
+    <string name="productivity">Total Productivity %</string>
+    <string name="productivity_current">Current Productivity %/day</string>
+    <string name="productivity_req">Required Productivity %/day</string>
+    <string name="profile_updated">Profile Picture Updated Successfully!</string>
+    <string name="progress_authentiation">Authenticating user please wait…</string>
+    <string name="progress_loading">Please wait while loading data</string>
+    <string name="progress_percentage">Progress %</string>
+    <string name="progress_pic">Progress Picture</string>
+    <string name="progress_pic_req">Please take atleast one progress picture</string>
+    <string name="project_id" translatable="false">gpms-projects</string>
+    <string name="proposed_amount">Amount(Rate * Quantity)</string>
+    <string name="proposed_quantity">Proposed Quantity</string>
+    <string name="provisional">Provisional</string>
+    <string name="qc_inspection">QC Inspection</string>
+    <string name="qc_inspection_fail">Qc Inspection Failed</string>
+    <string name="qc_inspection_submit">QC Inspection Submitted successfully</string>
+    <string name="qc_inspections_files">QC Inspections File Upload</string>
+    <string name="qc_status">Inspection Status</string>
+    <string name="qc_status_fail">Fail</string>
+    <string name="qc_status_pass">Pass</string>
+    <string name="qtl">qtl</string>
+    <string name="quantity">Quantity</string>
+    <string name="quantity_req">Please enter quantity</string>
+    <string name="quintal">Qtl</string>
+    <string name="range">Range</string>
+    <string name="rate">Rate</string>
+    <string name="rate_req">Please enter rate</string>
+    <string name="rates">Rates</string>
+    <string name="read_all">Read All</string>
+    <string name="ready_for_admin_sanction">Ready For ASN</string>
+    <string name="ready_for_detailed_est">Ready for Detailed Est</string>
+    <string name="ready_for_detailed_estimation">Ready For Detailed Estimation</string>
+    <string name="ready_for_estimation">Ready For Estimation</string>
+    <string name="ready_for_inception">Ready For Inception</string>
+    <string name="ready_for_loa">Ready For LOA</string>
+    <string name="ready_for_loa_type">PROCUREMENTS</string>
+    <string name="ready_for_project_det">Ready for Project Details</string>
+    <string name="ready_for_tsn">Ready For TSN</string>
+    <string name="ready_for_wo">Ready For Work Order</string>
+    <string name="ready_for_work_order">Ready for Work Order</string>
+    <string name="ready_loa">Ready for LOA</string>
+    <string name="reason_for_extension">Select reason for Extension :</string>
+    <string name="rec_266_2017_18">REC/266/2017-18</string>
+    <string name="recall">Recall</string>
+    <string name="recall_history">Recall History</string>
+    <string name="received_surrended">Received(+)/Surrended(-)</string>
+    <string name="receiver">Receiver</string>
+    <string name="recieved">Recieved</string>
+    <string name="recieved_surrended">Recieved(+) / Surrended(-)</string>
+    <string name="recommended_by">Recommended By</string>
+    <string name="recommended_extend_period">Recommended extended period</string>
+    <string name="recommended_extended_date">Recommended extended date</string>
+    <string name="recommended_mode">Recommanded mode of Execution</string>
+    <string name="recommended_mode_of_execution">Recommended mode of execution:</string>
+    <string name="recorded_measurements">Recorded Measurements</string>
+    <string name="ref_no">Ref. No.</string>
+    <string name="ref_num">Reference Number</string>
+    <string name="regd_no">Registration Number</string>
+    <string name="reject">Reject</string>
+    <string name="released_amount">Released Amount</string>
+    <string name="remaining">Remaining</string>
+    <string name="remaining_amount">Remaining Amount</string>
+    <string name="remaining_days">Remaining Days</string>
+    <string name="remaining_percentage">Remaining Percentage</string>
+    <string name="remaining_qty">Remaining Quantity</string>
+    <string name="remarks">Remarks</string>
+    <string name="remove">Remove</string>
+    <string name="request_eoat"><u>Request for EOAT</u></string>
+    <string name="requisition">Requisition</string>
+    <string name="requisition_date">Requisition Date</string>
+    <string name="requisition_info">Requisition Info</string>
+    <string name="requisition_no">Requisition Number</string>
+    <string name="requistion">REQUISITIONS</string>
+    <string name="resend">Resend</string>
+    <string name="resident">Resident</string>
+    <string name="resident_name">Resident Name</string>
+    <string name="resolution_date">Resolution Date</string>
+    <string name="resolution_name">Resolution Name</string>
+    <string name="resolution_no">Resolution Number</string>
+    <string name="resolution_record_failure">Could not save Resolution Record </string>
+    <string name="resolution_saved_successfully">Resolution Record saved successfully</string>
+    <string name="retendering">Retendering</string>
+    <string name="retry">Retry</string>
+    <string name="revert">Revert</string>
+    <string name="rft">Rft</string>
+    <string name="rmt">Rmt</string>
+    <string name="room_data_base_name">GPMS_Room_Database</string>
+    <string name="royaltyCharges_files">Royalty Charges File</string>
+    <string name="royalty_charges_file">Royalty Charges File</string>
+    <string name="rs">Rs.</string>
+    <string name="rupee">\u20B9</string>
+    <string name="sanctioned_amount">Sanctioned Amount</string>
+    <string name="save">Save</string>
+    <string name="save_as_drafts">Save as Draft</string>
+    <string name="save_draft">Record saved as a draft.</string>
+    <string name="save_draft2">Do you want to save this to draft?</string>
+    <string name="scheme">Scheme</string>
+    <string name="scheme_code">Scheme code</string>
+    <string name="scheme_name">Scheme name</string>
+    <string name="scheme_wise">Scheme wise</string>
+    <string name="scrutinity">Scrutiny</string>
+    <string name="search">Search...</string>
+    <string name="select">Select</string>
+    <string name="selectBudgetHead">Select Budget Head</string>
+    <string name="selectFunctions">Select Functions</string>
+    <string name="selectFund">Select Fund Type</string>
+    <string name="selectScheme">Select Scheme</string>
+    <string name="selectSubscheme">Select Subscheme</string>
+    <string name="selectYOS">Select Year of Sanction</string>
+    <string name="select_all">Select All</string>
+    <string name="select_authority_name">Please Select Authority Name</string>
+    <string name="select_csor">Select CSoR</string>
+    <string name="select_date">Select date</string>
+    <string name="select_designation">Select Designation</string>
+    <string name="select_emp_procurment">Select the employee to forward for Financial Bidding</string>
+    <string name="select_employee">Select Employee</string>
+    <string name="select_employee_to_forward_eoat">Select Employee to Forward EOAT:</string>
+    <string name="select_employee_to_forward_fieldreport">Select Employee to Forward FieldReport:</string>
+    <string name="select_epmloyee_for_loa">Select authorised person to generate LOA</string>
+    <string name="select_epmloyee_for_tender_details">Select Employee to Enter Tender Details</string>
+    <string name="select_for_suggestion">Select for suggestion</string>
+    <string name="select_functionary">Please select atleast one functionary.</string>
+    <string name="select_hierarchy">Select Hierarchy Level</string>
+    <string name="select_milestone">Select MileStone</string>
+    <string name="select_next_approver">Select Next approver</string>
+    <string name="select_proper_date">Please select proper date</string>
+    <string name="select_reason">Select Reason</string>
+    <string name="select_recommended_mode">Select recommended mode of Execution</string>
+    <string name="select_status">Select Status</string>
+    <string name="select_tv"><u>Select Employee For Preamble Create</u></string>
+    <string name="select_type_oeoat">Please Select Type of EOAT</string>
+    <string name="select_u">Select status</string>
+    <string name="select_ulb">Select ULB</string>
+    <string name="select_uoms">Select UOM</string>
+    <string name="select_wo">Select WO Template</string>
+    <string name="select_work_type">Select work type</string>
+    <string name="select_year_of_sanction">Select Year Of Sanction</string>
+    <string name="selected_hindrances_list">Selected hindrances list</string>
+    <string name="selection">Selection</string>
+    <string name="send">Send</string>
+    <string name="send_message">Send Message</string>
+    <string name="send_otp_login">Send OTP to verify</string>
+    <string name="send_otp_msg">OTP sent to your registered mobile number </string>
+    <string name="sender">Sender</string>
+    <string name="sent_record">Sent records</string>
+    <string name="sep_26_2017">Sep 26,2017</string>
+    <string name="serial_num">SNo</string>
+    <string name="service_provider_chrges">Service Provider Charges</string>
+    <string name="session_expired">Session expired</string>
+    <string name="set">Set</string>
+    <string name="set_fort_night_target"><u>Set target quantity for each Fortnight</u></string>
+    <string name="seven_button">7</string>
+    <string name="sft">Sft</string>
+    <string name="short_name">Short Name</string>
+    <string name="show_active_bills">Show Active Bills</string>
+    <string name="show_active_records">Show Active Records</string>
+    <string name="show_etl_bills">Show ETL Bills</string>
+    <string name="show_etl_records">Show ETL Records</string>
+    <string name="show_history">Show History</string>
+    <string name="show_password">Show Password</string>
+    <string name="sign_here">Sign Here</string>
+    <string name="signature">Signature</string>
+    <string name="signature_req">Please sign the form</string>
+    <string name="signatures">Signatures</string>
+    <string name="sin_sign">sin</string>
+    <string name="sindhu_ee">Sindhu EE</string>
+    <string name="single_delete">DEL</string>
+    <string name="site_observation">Site Observation</string>
+    <string name="six_button">6</string>
+    <string name="skip">SKIP</string>
+    <string name="snapshot">Snapshot</string>
+    <string name="social_audit">Visual Audit</string>
+    <string name="spillover_for_the_current_financial_year">Spillover for the Current Financial Year(E)=(A)-(B)</string>
+    <string name="sqm">Sqm</string>
+    <string name="square_root">√</string>
+    <string name="sravan">sravan</string>
+    <string name="stage_name">Stage Name</string>
+    <string name="stage_wise_works">Stage wise works</string>
+    <string name="stages">Stages</string>
+    <string name="stagnation_of_water">Stagnation of water</string>
+    <string name="start">GOT IT</string>
+    <string name="start_date">Start Date</string>
+    <string name="start_date_lbl">Start Date</string>
+    <string name="start_date_validation">Please select from date</string>
+    <string name="started">Started</string>
+    <string name="started_u">Started</string>
+    <string name="statistics">Statistics</string>
+    <string name="status">Status</string>
+    <string name="status_filter">Work Status</string>
+    <string name="status_lbl">Status : </string>
+    <string name="status_update_fail">Could not update current milestoneStatus</string>
+    <string name="status_update_success">Status updated successfully</string>
+    <string name="sub_division">Sub Division</string>
+    <string name="sub_division_code">Sub Division \n code</string>
+    <string name="sub_scheme">Sub Scheme</string>
+    <string name="submit">Submit</string>
+    <string name="submitted">Submitted</string>
+    <string name="submitted_by">Submitted By</string>
+    <string name="subtraction">-</string>
+    <string name="subtype_of_work">Subtype of Work</string>
+    <string name="successfully_submit">Your Report submitted successfully</string>
+    <string name="sum_of_additions">Sum Of Additions</string>
+    <string name="sum_of_additions_and_gross_amount">Sum Of Additions + Gross Amount</string>
+    <string name="sum_of_deductions">Sum Of Deductions</string>
+    <string name="supplementary_type">SUPP_BOQ</string>
+    <string name="surrended">Surrended</string>
+    <string name="sync">Sync</string>
+    <string name="sync_new_boq">Please sync new record with server.</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="sync_progress">Syncing application data...</string>
+    <string name="sync_text"> Please do sync now. \nYou did not sync your data from more than</string>
+    <string name="tag_color_code">color_code</string>
+    <string name="tag_is_new_record">is_new_record</string>
+    <string name="tag_ref_no">ref_no</string>
+    <string name="take_picture">Take Picture</string>
+    <string name="take_progress_picture">Take Progress Pictures</string>
+    <string name="tan_sign">tan</string>
+    <string name="taxes"><u>Taxes</u></string>
+    <string name="tcv">Tender Contract Value</string>
+    <string name="technicalSanctionLabel">technicalSanctionLabel</string>
+    <string name="technical_evaluation">Technical Evaluation</string>
+    <string name="technical_evaluation_statement">Technical Evaluation Statement</string>
+    <string name="technical_sanction">Technical Sanction</string>
+    <string name="technical_sanction_Amt">Technical Sanction Amount(ECV)</string>
+    <string name="technical_sanction_amount">Technical Sanction Amount</string>
+    <string name="technical_sanction_by">Technical Sanction By</string>
+    <string name="technical_sanction_date">Technical Sanction Date</string>
+    <string name="technical_sanction_no">Technical Sanction No</string>
+    <string name="technical_sanction_number">Technical Sanction Number</string>
+    <string name="technical_sanction_type">TECHNICAL_SANCTIONS</string>
+    <string name="technical_sanctioned">Technical Sanctioned</string>
+    <string name="tender_date">Tender Notification Date</string>
+    <string name="tender_no">Tender No.</string>
+    <string name="tender_number">Tender Notification No.</string>
+    <string name="tender_percentage">Tender Percentage</string>
+    <string name="tenders_procurements"><![CDATA[Tender & Procurement]]></string>
+    <string name="tes">TES</string>
+    <string name="test_check">Test Check</string>
+    <string name="test_checked">Test Checked</string>
+    <string name="test_milestone">Test Milestone</string>
+    <string name="test_type">Test type</string>
+    <string name="three_button">3</string>
+    <string name="time_period">Time Period</string>
+    <string name="tin_no">Tin Number</string>
+    <string name="title_activity_home">Fingerprint</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_fingerprint">One-touch Sign In</string>
+    <string name="to">To</string>
+    <string name="to_be_started">To be Started</string>
+    <string name="to_be_started_new">TO_BE_STARTED</string>
+    <string name="to_be_tender">To Be Tender</string>
+    <string name="to_be_tendered">To be Tendered</string>
+    <string name="to_date">To date</string>
+    <string name="toast_inception_failure">Could not save work inception record</string>
+    <string name="toast_inception_success">Work inception record saved successfully</string>
+    <string name="toast_inception_updated">Work inception record updated successfully</string>
+    <string name="toast_location_failure">Unable to find location</string>
+    <string name="toast_location_req">Please capture at least one location</string>
+    <string name="toast_login_failure">Some problem occurred. Please try after some time..</string>
+    <string name="toast_minutes_of_mettings_failure">Could not save Minutes Of Meeting Record </string>
+    <string name="toast_next_approver">Please select the next approver.</string>
+    <string name="toast_no_internet">No Internet. Please check your connection</string>
+    <string name="toast_no_mbook">MBook not yet created for this work</string>
+    <string name="toast_not_involved_in_mbook">You are not part of MBook hierarchy</string>
+    <string name="toast_preamble_record_failure">Could not save Preamble Record </string>
+    <string name="toast_social_audit_failure">Could not save visual audit record</string>
+    <string name="toast_social_audit_success">Visual audit record saved successfully</string>
+    <string name="toast_sync_failure">Sync Failure\t❌</string>
+    <string name="toast_sync_success">Sync Success\t✓</string>
+    <string name="toast_test_check_failure">Could not save test check record</string>
+    <string name="toast_test_check_success">Test check record saved successfully</string>
+    <string name="toast_upload_failure">Could not upload file</string>
+    <string name="toast_video_req">Video required</string>
+    <string name="toast_work_initiation_req">Please complete work initialisation inspection.</string>
+    <string name="todo">TODO</string>
+    <string name="tot_boq_executed">Total BOQ Executed Quantity</string>
+    <string name="tot_exces_qty">Excess Quantity (For This WorkSlip)</string>
+    <string name="total">Total </string>
+    <string name="total_amount">Total Amount</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="total_bills_approved_amount">Total Bills Approved Amount</string>
+    <string name="total_bills_paid">Total Bills Paid</string>
+    <string name="total_ecv_value">Total ECV Value </string>
+    <string name="total_executed_amount">Executed Amount</string>
+    <string name="total_funds_allocated">Total Funds Allocated(Sum of Funds(+))</string>
+    <string name="total_funds_recieved">Total Funds Yet To Be Received</string>
+    <string name="total_funds_surrended">Total Funds Surrendered</string>
+    <string name="total_item_quantity">Total item quantity</string>
+    <string name="total_number_of_completed_works">Total Number of Completed Works</string>
+    <string name="total_number_of_ongoing_works">Total Number of Ongoing Works</string>
+    <string name="total_quantity">Total Quantity</string>
+    <string name="total_tcv">Total TCV</string>
+    <string name="total_works">Total Works</string>
+    <string name="total_works_lable">Total Works : </string>
+    <string name="total_works_lable_admin"> Works : </string>
+    <string name="total_workslips_approved_amount">Total WorkSlips Approved Amount</string>
+    <string name="tracker_lbl">Tracker</string>
+    <string name="transfer_preferences">KEY_TRANSFER_PREFERENCES</string>
+    <string name="transfer_sync">Transfer Sync</string>
+    <string name="transferred_from">Transferred From</string>
+    <string name="trips">Trip</string>
+    <string name="two_button">2</string>
+    <string name="typeOfItem">Type Of Item</string>
+    <string name="type_oeoat">Type Of EOAT </string>
+    <string name="type_of_cover">Type of Cover</string>
+    <string name="type_of_quotation">Type Of Quotation</string>
+    <string name="type_of_test">Type of Test</string>
+    <string name="type_of_test_for_view">Type of Test : </string>
+    <string name="type_of_work">Type of Work</string>
+    <string name="ud_wise_SOA">User Department wise Spill Over Analysis</string>
+    <string name="ulb">ULB</string>
+    <string name="ulbname">ULB Name</string>
+    <string name="units">Units</string>
+    <string name="units_req">Units can not be 0</string>
+    <string name="uomName">Unit of Measurement</string>
+    <string name="upload_file">Upload File</string>
+    <string name="upto_date_gross_bill_amount">Gross Amount Up To Date + Mobilization</string>
+    <string name="upto_date_gross_bill_amount_excluding_non_sor"> Gross Amount Up To Date Excluding NON SOR</string>
+    <string name="upto_previous_values">Upto Previous Values</string>
+    <string name="upto_to_date_values">Upto To Date Values</string>
+    <string name="uptodate_amount">UptoDate Amount</string>
+    <string name="user_dept">User \n Department</string>
+    <string name="user_deptartment">User Department</string>
+    <string name="user_name">Username</string>
+    <string name="utilization_report">Utilization Report</string>
+    <string name="valid_mobile_number">Please enter valid mobile number</string>
+    <string name="valid_otp">Please Enter Valid OTP</string>
+    <string name="validate_otp">Validate OTP</string>
+    <string name="value_of_work_done_upto_now_excluding_non_sor">Value of Work Done Till Now Excluding NON SOR</string>
+    <string name="values_of_work_one">Values of work done</string>
+    <string name="verify">Verify</string>
+    <string name="verify_approve">Verify &amp; Approve</string>
+    <string name="verify_authority_records">Verify Authority \n Records</string>
+    <string name="verify_workorder">Verify WORKORDER</string>
+    <string name="verifyloa">Verify LOA</string>
+    <string name="version">VERSION %s</string>
+    <string name="video">Video</string>
+    <string name="view">View</string>
+    <string name="view_all">View all</string>
+    <string name="view_analytics">♦ Decision making analytics  </string>
+    <string name="view_funds_list">View Funds List</string>
+    <string name="view_images">View Images</string>
+    <string name="view_more">View more</string>
+    <string name="view_utilization_report">View Utilization Report</string>
+    <string name="view_visualizion">\n♦ Viewing all works in map</string>
+    <string name="view_works_list">View Works List</string>
+    <string name="viewloa">View LOA</string>
+    <string name="visualisation">Visualization</string>
+    <string name="waiting_for_admin_sanction">Waiting for Admin Sanction</string>
+    <string name="waiting_for_technical_sanction">Waiting for Technical Sanction</string>
+    <string name="ward">Ward</string>
+    <string name="watchlist_alert">Do you want to add in watchlist?</string>
+    <string name="watchlist_alert_remove">Do you want to remove from watchlist?</string>
+    <string name="watchlist_update_fail">Could not update watchlist</string>
+    <string name="watchlist_update_success">Watchlist updated successfully</string>
+    <string name="wincode">WIN Code</string>
+    <string name="wincode_work_name"><![CDATA[WinCode & Work Name]]></string>
+    <string name="wo_date">W.O Date:</string>
+    <string name="wo_date_comments">W.O Date Comments</string>
+    <string name="wo_date_template_name">W.O Template Name</string>
+    <string name="wo_no">W.O NO:</string>
+    <string name="wo_type">WORK_ORDERS</string>
+    <string name="work_group_name">Work Group Name</string>
+    <string name="work_in_progress">Works in Progress</string>
+    <string name="work_intialization_saved_successfully">Work Initialization Milestone Record saved successfully</string>
+    <string name="work_location">Work Location</string>
+    <string name="work_location_lbl">Work Location : </string>
+    <string name="work_name">Work Name</string>
+    <string name="work_name_req">Please enter work name</string>
+    <string name="work_oder_date">Work Oder Date</string>
+    <string name="work_offline">♦ Take measurements even in offline</string>
+    <string name="work_order">Work Order</string>
+    <string name="work_order_created">Work Order created at</string>
+    <string name="work_order_date">Work Order Date</string>
+    <string name="work_order_info">Work Order Info</string>
+    <string name="work_order_issued">Work order issued</string>
+    <string name="work_order_no">Work Order No</string>
+    <string name="work_order_number">Work Order Number</string>
+    <string name="work_order_status">Work Order Status</string>
+    <string name="work_orders">Work Orders</string>
+    <string name="work_percentage_lbl">Work Percentage</string>
+    <string name="work_period">Work period</string>
+    <string name="work_progress">Work Progress</string>
+    <string name="work_progress_lbl">Progress Percentage : </string>
+    <string name="work_sanction_amt">Work Sanctioned Amount</string>
+    <string name="work_search">Work Search</string>
+    <string name="work_slip">Work Slips</string>
+    <string name="work_slip_num">Workslip Ref Number</string>
+    <string name="work_slip_ref_number">Work slip reference number</string>
+    <string name="work_stage">Work Stage</string>
+    <string name="work_stages">Work Stages</string>
+    <string name="work_status">Status of Work</string>
+    <string name="work_status_req">Please select work currentStatus</string>
+    <string name="work_transfer">Work transferred</string>
+    <string name="work_wise_progress">Work wise progress</string>
+    <string name="works">Works</string>
+    <string name="workslip_info">Workslip Info</string>
+    <string name="x_power_y">1/x</string>
+    <string name="x_square">x^y</string>
+    <string name="yearOfSanction">Year Of Sanction</string>
+    <string name="year_of_sanction">Year Of Sanction</string>
+    <string name="yes">Yes</string>
+    <string name="zero_button">0</string>
+    <string name="zone">Zones wise</string>
+    <string name="zone_name">Zone Name</string>
+    <style name="AppFullScreenTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="android:actionBarStyle">@style/AppTheme.NoActionBar</item>
+        <item name="android:editTextStyle">@style/PMSEditText</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <item name="drawerArrowStyle">@style/DrawerArrowStyle</item>
+        
+        <item name="android:typeface">serif</item>
+        
+
+        
+    </style>
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar"/>
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light"/>
+    <style name="Dialog_No_Border">
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="DrawerArrowStyle" parent="Widget.AppCompat.DrawerArrowToggle">
+        <item name="color">@android:color/white</item>
+    </style>
+    <style name="MyDenseOutlined" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense">
+        <item name="materialCardViewStyle">@style/MyThemeOverlayOutlinedDense</item>
+
+    </style>
+    <style name="MyTextInputEditText_outlinedBox_dense_h" parent="@style/Widget.MaterialComponents.TextInputEditText.OutlinedBox.Dense">
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+    <style name="MyThemeOverlayOutlinedDense">
+        <item name="editTextStyle">@style/MyTextInputEditText_outlinedBox_dense_h
+        </item>
+    </style>
+    <style name="PMSEditText" parent="android:Widget.EditText">
+        <item name="android:background">@drawable/apptheme_edit_text_holo_dark</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="Theme.AppCompat.Light.NoActionBar.FullScreen" parent="@style/Theme.AppCompat.Light">
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+    <style name="error_appearance" parent="@android:style/TextAppearance">
+        <item name="android:textColor">@color/red</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="myFullscreenAlertDialogStyle" parent="Theme.AppCompat.Light.DarkActionBar">      //no actionbar, but status bar exists
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>        //smooth animation
+        <item name="colorAccent">@color/colorAccent</item>                      //change button text color
+    </style>
+    <style name="passed_appearance" parent="@android:style/TextAppearance">
+        <item name="android:textColor">@color/green_dark</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="primary_text_wrap">
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:textColor">@color/white</item>
+        
+        
+        <item name="android:layout_margin">@dimen/element_margin</item>
+        <item name="android:textAppearance">?android:attr/textAppearanceMedium</item>
+
+    </style>
+    <style name="tooltip_style">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="backgroundColor">@color/green_light_background</item>
+        <item name="cornerRadius">10dp</item>
+    </style>
+</resources>

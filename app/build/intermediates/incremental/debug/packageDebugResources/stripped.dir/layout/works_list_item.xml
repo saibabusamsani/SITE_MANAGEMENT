@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/animation"
+    android:background="@color/background">
+
+    <TextView
+        android:id="@+id/work_name_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Test Project"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:layout_toLeftOf="@+id/watchlist_iv"
+        android:textColor="@color/white" />
+
+    <ImageView
+        android:id="@+id/watchlist_iv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignTop="@+id/work_name_tv"
+        android:layout_marginRight="10dp"
+        android:src="@drawable/ic_watchlist_add" />
+
+    <!--<ImageView
+        android:id="@+id/mbook_history_iv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/work_name_tv"
+        android:layout_marginRight="10dp"
+        android:src="@drawable/ic_mbook_view"
+        android:layout_toLeftOf="@+id/watchlist_iv"
+        android:layout_marginLeft="10dp" />-->
+
+    <RelativeLayout
+        android:layout_below="@+id/work_name_tv"
+        android:id="@+id/fileNumberRl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+    </RelativeLayout>
+    <TextView
+        android:id="@+id/win_code_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_marginRight="10dp"
+        android:text="@string/wincode"
+        android:layout_below="@+id/fileNumberRl"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/win_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_toRightOf="@+id/win_code_tv"
+        android:layout_alignBottom="@+id/win_code_tv"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/retender_significance_icon_tv"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="10dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignTop="@+id/win_code_tv"
+        android:textColor="@color/white"
+        android:visibility="invisible"/>
+
+    <TextView
+        android:id="@+id/work_type_lbl_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_marginRight="10dp"
+        android:text="@string/main_category_lbl"
+        android:layout_below="@+id/win_tv"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/main_category_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_toRightOf="@+id/work_type_lbl_tv"
+        android:ellipsize="end"
+        android:layout_alignBottom="@+id/work_type_lbl_tv"
+        android:singleLine="true"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/ward_lbl_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_marginRight="10dp"
+        android:text="@string/areas_lbl"
+        android:layout_below="@+id/main_category_tv"
+        android:textColor="@color/white"
+        android:visibility="visible"/>
+
+    <TextView
+        android:id="@+id/ward_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        android:layout_marginTop="10dp"
+        android:layout_toRightOf="@+id/ward_lbl_tv"
+        android:ellipsize="end"
+        android:layout_alignBottom="@+id/ward_lbl_tv"
+        android:singleLine="true"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/status_lbl_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_marginRight="10dp"
+        android:text="@string/status_lbl"
+        android:layout_below="@+id/ward_lbl_tv"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/status_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_toRightOf="@+id/status_lbl_tv"
+        android:layout_alignBottom="@+id/status_lbl_tv"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/progress_lbl_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_marginRight="10dp"
+        android:text="@string/work_progress_lbl"
+        android:layout_below="@+id/status_lbl_tv"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/progress_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_alignBottom="@+id/progress_lbl_tv"
+        android:layout_toRightOf="@+id/progress_lbl_tv"
+        android:textColor="@color/white" />
+    <LinearLayout
+        android:id="@+id/details"
+        android:layout_below="@+id/progress_tv"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+    <LinearLayout
+        android:id="@+id/agreement_no_tr"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10dp"
+            android:text="@string/agreement_number"
+            android:layout_below="@+id/status_lbl_tv"
+            android:textColor="@color/white" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="10dp"
+            android:text="@string/colon"
+            android:layout_below="@+id/status_lbl_tv"
+            android:textColor="@color/white" />
+        <TextView
+            android:id="@+id/agreement_no_tv"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/progress_lbl_tv"
+            android:layout_toRightOf="@+id/progress_lbl_tv"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/contractor_name_tr"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10dp"
+            android:text="@string/contractor_name1"
+            android:layout_below="@+id/status_lbl_tv"
+            android:textColor="@color/white" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="10dp"
+            android:text="@string/colon"
+            android:layout_below="@+id/status_lbl_tv"
+            android:textColor="@color/white" />
+        <TextView
+            android:id="@+id/contractor_name_tv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/progress_lbl_tv"
+            android:layout_toRightOf="@+id/progress_lbl_tv"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/bill_type_tr"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10dp"
+            android:text="@string/paymentType"
+            android:layout_below="@+id/status_lbl_tv"
+            android:textColor="@color/white" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="10dp"
+            android:text="@string/colon"
+            android:layout_below="@+id/status_lbl_tv"
+            android:textColor="@color/white" />
+        <TextView
+            android:id="@+id/paymentType"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/progress_lbl_tv"
+            android:layout_toRightOf="@+id/progress_lbl_tv"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+    <LinearLayout
+        android:visibility="gone"
+        android:id="@+id/workStageTr"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10dp"
+            android:text="@string/work_stage"
+            android:layout_below="@+id/status_lbl_tv"
+            android:textColor="@color/white" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="10dp"
+            android:text="@string/colon"
+            android:layout_below="@+id/status_lbl_tv"
+            android:textColor="@color/white" />
+        <TextView
+            android:id="@+id/workStage"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/progress_lbl_tv"
+            android:layout_toRightOf="@+id/progress_lbl_tv"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/details"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="5dp"
+        android:orientation="horizontal">
+
+
+
+        <TextView
+            android:id="@+id/analytics_tv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="5dp"
+            android:layout_weight="0.3"
+            android:background="@color/yellow_button"
+            android:gravity="center_horizontal"
+            android:padding="3dp"
+            android:textColor="@color/black"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:text="@string/tracker_lbl" />
+
+        <TextView
+            android:id="@+id/snapshot_tv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="5dp"
+            android:layout_weight="0.3"
+            android:background="@color/green_button"
+            android:gravity="center_horizontal"
+            android:textColor="@color/black"
+            android:padding="3dp"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:text="@string/snapshot" />
+
+        <TextView
+            android:id="@+id/works_tv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.3"
+            android:background="@color/orange_button"
+            android:gravity="center_horizontal"
+            android:padding="3dp"
+            android:textColor="@color/black"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:text="@string/works" />
+    </LinearLayout>
+</RelativeLayout>

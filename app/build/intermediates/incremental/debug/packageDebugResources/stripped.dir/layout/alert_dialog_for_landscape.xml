@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/transparent_black">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/message_tv"
+        android:layout_margin="20dp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:text="@string/land_scape_mode"
+        android:textAppearance="?android:attr/textAppearanceLarge" />
+
+    <androidx.appcompat.widget.AppCompatCheckBox
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/dont_show_cb"
+        android:text="@string/dont_show_popup"
+        android:textColor="@color/white"
+        app:buttonTint="@color/white"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:layout_margin="10dp" />
+
+    <Button
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/ok_btn"
+        android:layout_gravity="center"
+        android:text="@string/ok"
+        android:layout_margin="20dp"
+        android:background="@color/blue_button" />
+
+</LinearLayout>

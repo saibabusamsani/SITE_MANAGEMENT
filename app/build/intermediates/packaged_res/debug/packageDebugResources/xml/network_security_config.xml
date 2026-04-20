@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+
+        <domain includeSubdomains="true">45.114.246.95</domain>
+        <domain includeSubdomains="true">20.219.88.98</domain>
+        <domain includeSubdomains="true">104.211.225.239</domain>
+        <domain includeSubdomains="true">192.168.0.136</domain>
+
+        <trust-anchors>
+            <certificates src="@raw/root_trustttt" />
+        </trust-anchors>
+
+    </domain-config>
+</network-security-config>

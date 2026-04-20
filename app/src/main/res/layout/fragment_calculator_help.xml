@@ -1,0 +1,16 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.leadwinner.gpms_upsida.fragments.CalculatorHelp">
+
+
+    <WebView
+        android:id="@+id/description_wv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/image"
+        android:text=""
+        android:textAppearance="?android:attr/textAppearanceLarge" />
+
+</FrameLayout>
